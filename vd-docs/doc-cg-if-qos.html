@@ -82,7 +82,19 @@
     <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -286,6 +298,9 @@
           <a href="doc-intro.html">latest</a>
         </li>
         <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
           <a href="2026.09/doc-intro.html">2026.09</a>
         </li>
         <li class="version">
@@ -329,6 +344,7 @@
   <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
     <a class="version is-current" href="doc-cg-if-qos.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-if-qos.html">2026.12</a>
     <a class="version" href="2026.09/doc-cg-if-qos.html">2026.09</a>
     <a class="version" href="2026.06/doc-cg-if-qos.html">2026.06</a>
     <a class="version" href="2026.03/doc-cg-if-qos.html">2026.03</a>
@@ -722,6 +738,19 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <div class="paragraph">
 <p>Enable Single Leaky Bucket shaping on traffic class 7 with CBS 2000 Bytes and CIR 50 MB - Data Rate.</p>
 </div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The 'committed-burst-size' is rounded to the nearest value supported, so a
+'committed-burst-size' of 0 gives the smallest burst size supported.
+</td>
+</tr>
+</table>
+</div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message.</p>
 </div>
@@ -769,7 +798,77 @@ The shaper can be either Credit Based or Single Leaky.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="qos-sched-dwwr"><a class="anchor" href="#qos-sched-dwwr"></a>6. Configure Weighted Round Robin scheduling on a port.</h2>
+<h2 id="qos-port-shaper"><a class="anchor" href="#qos-port-shaper"></a>6. Configure Port Shaping on a port.</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The interface (port) name is '1'<br>
+A port shaper limits the egress rate of the whole port. It shapes the traffic after the
+traffic-class shapers and the scheduler, so it can be combined with both.<br>
+The port shaper is a Single Leaky Bucket shaper. By default, no port shaper is enabled.</p>
+</div>
+<div class="paragraph">
+<p>The 'port-shaper' container is a presence container: the port is shaped while it exists.<br>
+The 'committed-information-rate' is mandatory and 'mode' has a default. A
+'committed-burst-size' that is left out is 0, which gives the smallest burst size supported.<br>
+As for any container, an iPATCH of 'port-shaper' replaces the whole container, so a change is done
+by writing all the leaves that are to keep a value other than the default.</p>
+</div>
+<div class="paragraph">
+<p>Enable port shaping with CIR 100 MB and CBS 4096 Bytes - Line Rate.</p>
+</div>
+<div class="paragraph">
+<p><code>IPATCH</code> request message.</p>
+</div>
+<div id="cg-ipatch-req-port-shaper" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+     mchp-velocitysp-port:eth-qos/config/port-shaper"
+  : committed-information-rate: 100000
+    committed-burst-size: 4096
+    mode: line</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s confirm that the port shaper has been enabled:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message.</p>
+</div>
+<div id="cg-fetch-req-port-shaper-1" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+   mchp-velocitysp-port:eth-qos/config/port-shaper"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message.</p>
+</div>
+<div id="cg-fetch-res-port-shaper-1" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-port:eth-qos/config/\
+     port-shaper"
+  : committed-information-rate: 100000
+    committed-burst-size: 4096
+    mode: line</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Delete the port shaper to disable port shaping.</p>
+</div>
+<div class="paragraph">
+<p><code>IPATCH</code> request message.</p>
+</div>
+<div id="cg-ipatch-req-port-shaper-del" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+     mchp-velocitysp-port:eth-qos/config/port-shaper"
+  :</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="qos-sched-dwwr"><a class="anchor" href="#qos-sched-dwwr"></a>7. Configure Weighted Round Robin scheduling on a port.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>In WRR, each traffic-class is given a percentage of the available bandwidth.<br>
@@ -849,7 +948,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_configure_the_wrr_scheduler_mode"><a class="anchor" href="#_configure_the_wrr_scheduler_mode"></a>6.1. Configure the WRR scheduler mode.</h3>
+<h3 id="_configure_the_wrr_scheduler_mode"><a class="anchor" href="#_configure_the_wrr_scheduler_mode"></a>7.1. Configure the WRR scheduler mode.</h3>
 <div class="paragraph">
 <p>Default the WRR scheduler is assigning the <code>traffic-class-schedulers-bandwidth</code> percentage based on Line Rate.</p>
 </div>
@@ -914,7 +1013,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="qos-police"><a class="anchor" href="#qos-police"></a>7. Configure Port Policing on a port.</h2>
+<h2 id="qos-police"><a class="anchor" href="#qos-police"></a>8. Configure Port Policing on a port.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>On each port, a number of policers can be enabled. The maximum number of policers is hardware dependent.
@@ -954,7 +1053,7 @@ The rate can burst at a higher rate until a configured number of bytes (<code>bu
 </div>
 </div>
 <div class="sect2">
-<h3 id="_enable_policing_of_unknown_unicast_frames"><a class="anchor" href="#_enable_policing_of_unknown_unicast_frames"></a>7.1. Enable Policing of unknown unicast frames.<br></h3>
+<h3 id="_enable_policing_of_unknown_unicast_frames"><a class="anchor" href="#_enable_policing_of_unknown_unicast_frames"></a>8.1. Enable Policing of unknown unicast frames.<br></h3>
 <div class="paragraph">
 <p>The index is 1.<br>
 The rate is 1000 frames per second.<br>
@@ -1002,7 +1101,7 @@ The burst capacity is 2000 bytes.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_enable_policing_of_known_multicast_frames"><a class="anchor" href="#_enable_policing_of_known_multicast_frames"></a>7.2. Enable Policing of known multicast frames.<br></h3>
+<h3 id="_enable_policing_of_known_multicast_frames"><a class="anchor" href="#_enable_policing_of_known_multicast_frames"></a>8.2. Enable Policing of known multicast frames.<br></h3>
 <div class="paragraph">
 <p>First, add a static entry in the FDB. This is now a known multicast MAC.</p>
 </div>
@@ -1078,7 +1177,7 @@ The burst capacity is 3000 bytes.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_delete_a_port_policer"><a class="anchor" href="#_delete_a_port_policer"></a>7.3. Delete a Port Policer.<br></h3>
+<h3 id="_delete_a_port_policer"><a class="anchor" href="#_delete_a_port_policer"></a>8.3. Delete a Port Policer.<br></h3>
 <div class="paragraph">
 <p>The unknown-unicast Port Policer with index 1 is deleted.</p>
 </div>
@@ -1122,7 +1221,7 @@ The burst capacity is 3000 bytes.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_use_case_how_to_utilize_the_pcp_decoding_and_encoding"><a class="anchor" href="#_use_case_how_to_utilize_the_pcp_decoding_and_encoding"></a>8. Use case - how to utilize the PCP decoding and encoding</h2>
+<h2 id="_use_case_how_to_utilize_the_pcp_decoding_and_encoding"><a class="anchor" href="#_use_case_how_to_utilize_the_pcp_decoding_and_encoding"></a>9. Use case - how to utilize the PCP decoding and encoding</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The PCP decoding and encoding can be used to control priority (queue) classification of ingress frames based
@@ -1137,7 +1236,7 @@ Port2: TAG aware. Frames are transmitted with classified VID as TAG VID value.</
 <p>To exemplify the decoding and encoding, Port1 is considered the ingress port and Port2 is the egress port.</p>
 </div>
 <div class="sect2">
-<h3 id="_set_the_vlan_tag_port_type_of_the_ports"><a class="anchor" href="#_set_the_vlan_tag_port_type_of_the_ports"></a>8.1. Set the VLAN TAG port type of the ports.</h3>
+<h3 id="_set_the_vlan_tag_port_type_of_the_ports"><a class="anchor" href="#_set_the_vlan_tag_port_type_of_the_ports"></a>9.1. Set the VLAN TAG port type of the ports.</h3>
 <div class="paragraph">
 <p>The interface (port) names '1' and '2' must have 'port-type' as 'c-vlan-bridge-port' meaning C-TAG aware.</p>
 </div>
@@ -1163,7 +1262,7 @@ Port2: TAG aware. Frames are transmitted with classified VID as TAG VID value.</
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_the_default_vid_on_the_port"><a class="anchor" href="#_set_the_default_vid_on_the_port"></a>8.2. Set the default VID on the port.</h3>
+<h3 id="_set_the_default_vid_on_the_port"><a class="anchor" href="#_set_the_default_vid_on_the_port"></a>9.2. Set the default VID on the port.</h3>
 <div class="paragraph">
 <p>The interface (port) name '1' must have 'pvid' set to 10 in order to classify UN-TAGGED
 frames to VLAN10.</p>
@@ -1180,7 +1279,7 @@ frames to VLAN10.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_the_default_priority_on_the_port"><a class="anchor" href="#_set_the_default_priority_on_the_port"></a>8.3. Set the default Priority on the port.</h3>
+<h3 id="_set_the_default_priority_on_the_port"><a class="anchor" href="#_set_the_default_priority_on_the_port"></a>9.3. Set the default Priority on the port.</h3>
 <div class="paragraph">
 <p>The interface (port) name '1' must have 'default-priority' set to 4 in order to classify UN-TAGGED
 frames to priority (queue) 4.</p>
@@ -1197,7 +1296,7 @@ frames to priority (queue) 4.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_the_vlan"><a class="anchor" href="#_add_the_vlan"></a>8.4. Add the VLAN.</h3>
+<h3 id="_add_the_vlan"><a class="anchor" href="#_add_the_vlan"></a>9.4. Add the VLAN.</h3>
 <div class="paragraph">
 <p>VLAN10 must have interface (port) names '1' and '2' as members.<br></p>
 </div>
@@ -1222,7 +1321,7 @@ frames to priority (queue) 4.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_create_decoding_priority_map"><a class="anchor" href="#_create_decoding_priority_map"></a>8.5. Create decoding 'priority-map'.</h3>
+<h3 id="_create_decoding_priority_map"><a class="anchor" href="#_create_decoding_priority_map"></a>9.5. Create decoding 'priority-map'.</h3>
 <div class="paragraph">
 <p>Create an empty 'priority-map' on ingress Port1.</p>
 </div>
@@ -1283,7 +1382,7 @@ PCP 7 &#8594; (Prio 4 - dei false)</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_create_encoding_priority_map"><a class="anchor" href="#_create_encoding_priority_map"></a>8.6. Create encoding 'priority-map'.</h3>
+<h3 id="_create_encoding_priority_map"><a class="anchor" href="#_create_encoding_priority_map"></a>9.6. Create encoding 'priority-map'.</h3>
 <div class="paragraph">
 <p>Create an empty 'priority-map' on egress Port2.</p>
 </div>
@@ -1344,7 +1443,7 @@ PCP 7 &#8594; (Prio 4 - dei false)</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_verify_the_encodingdecoding_configuration"><a class="anchor" href="#_verify_the_encodingdecoding_configuration"></a>8.7. Verify the encoding/decoding configuration.</h3>
+<h3 id="_verify_the_encodingdecoding_configuration"><a class="anchor" href="#_verify_the_encodingdecoding_configuration"></a>9.7. Verify the encoding/decoding configuration.</h3>
 <div class="paragraph">
 <p>Verify the configuration by injecting frames into the DUT:<br>
 UN-TAGGED frame into port1 observing the frame egressing port2 C-TAGGED with VID10 and PCP4.<br>

@@ -2,10 +2,10 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "VelocityDRIVE-SP client-lib SBOM (VelocitySP-v2026.09)",
-  "documentNamespace": "https://microchip.com/velocitydrivesp/velocitydrive-sp-client-lib-sbom-262390e0-f485-46c1-9391-5ce2495300b5",
+  "name": "VelocityDRIVE-SP client-lib SBOM (VelocitySP-v2026.12)",
+  "documentNamespace": "https://microchip.com/velocitydrivesp/velocitydrive-sp-client-lib-sbom-cd791839-1fb2-4d9e-b9d7-303497ba440b",
   "creationInfo": {
-    "created": "2026-09-23T13:13:54Z",
+    "created": "2026-12-18T07:57:05Z",
     "creators": [
       "Tool: support/scripts/sbom-spdx",
       "Organization: Microchip Technology Inc."
@@ -15,7 +15,7 @@
     {
       "SPDXID": "SPDXRef-lm-client",
       "name": "LIB: VelocityDRIVE-SP client library",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -45,7 +45,7 @@
     {
       "SPDXID": "SPDXRef-lm-utils-cbor",
       "name": "LIB: lm_utils CBOR",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -57,7 +57,7 @@
     {
       "SPDXID": "SPDXRef-ut-utils",
       "name": "LIB: ut-utils",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",

@@ -82,7 +82,19 @@
     <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -286,6 +298,9 @@
           <a href="doc-intro.html">latest</a>
         </li>
         <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
           <a href="2026.09/doc-intro.html">2026.09</a>
         </li>
         <li class="version">
@@ -329,6 +344,7 @@
   <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
     <a class="version is-current" href="doc-cg-if-port.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-if-port.html">2026.12</a>
     <a class="version" href="2026.09/doc-cg-if-port.html">2026.09</a>
     <a class="version" href="2026.06/doc-cg-if-port.html">2026.06</a>
     <a class="version" href="2026.03/doc-cg-if-port.html">2026.03</a>
@@ -881,7 +897,24 @@ A value of 0xFF indicates that the PHY did not return a valid reading.</p>
 <code>mode</code>.
 The optional <code>pattern</code> selects the PRBS polynomial for PRBS-based modes and is
 ignored for other modes.
-The test runs to completion and the result is stored as read-only state.</p>
+The test runs in the background after the action returns, and the result is
+stored as read-only state when the test has completed.</p>
+</div>
+<div class="paragraph">
+<p>The <code>activate</code> action returns an error if a one-shot test is already running
+on the same port.
+The frame generator and PRBS generator tests do not change active multi-step
+primitives, so these are used to prepare the tests, for example a line-side
+loop on the far end, see <a href="#cg-port-test-multi-step">Multi-Step Test</a>.</p>
+</div>
+<div class="paragraph">
+<p>The cable diagnostic and the host-side loop frame test set up the port
+themselves: they isolate the port, and the host-side loop frame test also
+creates the host-side loop.
+They remove what they set up at the end of the test.
+The multi-step <code>isolate</code>, <code>line-side-loop</code> and <code>host-side-loop</code> primitives must
+not be active on the port when one of these tests is activated or while it
+runs.</p>
 </div>
 <div class="sect3">
 <h4 id="_cable_diagnostic"><a class="anchor" href="#_cable_diagnostic"></a>4.2.1. Cable Diagnostic</h4>
@@ -889,8 +922,26 @@ The test runs to completion and the result is stored as read-only state.</p>
 <p>The port is isolated during the test, meaning frames are not forwarded to and
 from the port.
 The cable diagnostic test is executed.
-It reports whether a link was detected and, for each pair, the fault status
-and estimated cable length in metres.</p>
+The isolation is removed at the end of the test.
+It reports whether a link was detected and, for each pair, the status and the
+length in metres.</p>
+</div>
+<div class="paragraph">
+<p>A pair that is open or shorted reflects the test pulse, and the length is the
+distance to the point where the pair is open or shorted.
+It is only reported for a pair with the status <code>open</code> or <code>short</code>.
+For a cable that is not connected at the far end, the open is at the far end,
+so the length is the length of the cable.
+For a pair that is correctly terminated the status is <code>ok</code> and the length is 0,
+as there is nothing to measure.
+The length is also 0 when the open or short is at the port, for example when no
+cable is connected.
+The length is an integer number of metres and may vary by 1 metre between runs.</p>
+</div>
+<div class="paragraph">
+<p>Run the cable diagnostic on a port with the link down.
+The status of a pair is not reliable on a port with the link up: it can change
+between runs on the same cable.</p>
 </div>
 <div class="admonitionblock note">
 <table>
@@ -960,7 +1011,7 @@ from the port.
 The host-side loop is created, meaning frames generated against the line are
 looped back to the host.
 Frames are generated at line speed for a predefined time.
-The host-side loop is then removed.
+The host-side loop and the isolation are then removed.
 A healthy loopback path yields equal transmit and receive frame counts.</p>
 </div>
 <div class="paragraph">
@@ -1001,11 +1052,13 @@ A healthy loopback path yields equal transmit and receive frame counts.</p>
 <div class="sect3">
 <h4 id="_frame_generator_test"><a class="anchor" href="#_frame_generator_test"></a>4.2.3. Frame Generator Test</h4>
 <div class="paragraph">
-<p>The port is isolated during the test, meaning frames are not forwarded to and
-from the port.
+<p>The test does not isolate the port. To prevent normal traffic from being
+forwarded to and from the port, isolate it with the multi-step <code>isolate</code> action
+first.
 Frames are generated against the line at line speed for a predefined time.
 A line-side loopback or a looping cable must be present before running this
-test.</p>
+test, for example set up with the multi-step <code>line-side-loop</code> action on the
+far end.</p>
 </div>
 <div class="paragraph">
 <p>POST request message:</p>
@@ -1045,11 +1098,23 @@ test.</p>
 <div class="sect3">
 <h4 id="_prbs_generator_test"><a class="anchor" href="#_prbs_generator_test"></a>4.2.4. PRBS Generator Test</h4>
 <div class="paragraph">
-<p>The port is isolated during the test, meaning frames are not forwarded to and
-from the port.
-The PRBS pattern is generated against the line for a predefined time.
-A line-side loopback or a looping cable must be present before running this
-test.</p>
+<p>The switch SerDes generates the PRBS pattern against the line for a predefined
+time and checks the pattern it receives back.
+The pattern is a bit stream, not frames, so the interface statistics do not
+change during the test; the result is the error count shown below.</p>
+</div>
+<div class="paragraph">
+<p>The test is only meaningful on a port where the switch SerDes drives the medium
+directly, such as an SFP port with a direct attach cable.
+The far end must loop the pattern back in its own SerDes: a line-side loop
+(<code>loop-outer</code>) on a far end port without a PHY, or a looping cable.
+On a port with a PHY, the pattern does not pass the PHY and the error count
+does not describe the line.</p>
+</div>
+<div class="paragraph">
+<p>The test does not isolate the port.
+Use the multi-step <code>isolate</code> action first, as shown in
+<a href="#cg-port-test-multi-step">the line-side loop one-shot PRBS test</a>.</p>
 </div>
 <div class="paragraph">
 <p>POST request message:</p>
@@ -1088,7 +1153,7 @@ test.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_multi_step_test"><a class="anchor" href="#_multi_step_test"></a>4.3. Multi-Step Test</h3>
+<h3 id="cg-port-test-multi-step"><a class="anchor" href="#cg-port-test-multi-step"></a>4.3. Multi-Step Test</h3>
 <div class="paragraph">
 <p>The multi-step test exposes individual diagnostic primitives that can be
 combined in any order.
@@ -1111,7 +1176,7 @@ link partner.</p>
 <pre>Near end:  isolate(true)
 Far end:   line-side-loop(active=true, position=loop-outer)
 Near end:  one-shot-test(frame-gen)
-           Fetch one-shot-test-result/frame-gen
+           Fetch one-shot-test/frame-gen
 Far end:   line-side-loop(false)
 Near end:  isolate(false)</pre>
 </div>
@@ -1124,7 +1189,7 @@ Near end:  isolate(false)</pre>
 <pre>Near end:  isolate(true)
 Far end:   line-side-loop(active=true, position=loop-outer)
 Near end:  one-shot-test(prbs-gen)
-           Fetch one-shot-test-result/prbs-gen
+           Fetch one-shot-test/prbs-gen
 Far end:   line-side-loop(false)
 Near end:  isolate(false)</pre>
 </div>
@@ -1162,8 +1227,8 @@ Near end:  isolate(false)</pre>
 <div class="content">
 <pre>Far end + Near end:
            prbs-switch(true)
-           prbs-switch(false)
-           Fetch multi-step-test/result/prbs-switch-error-count</pre>
+           Fetch multi-step-test/result/prbs-switch-error-count
+           prbs-switch(false)</pre>
 </div>
 </div>
 </dd>
@@ -1173,14 +1238,32 @@ Near end:  isolate(false)</pre>
 <div class="content">
 <pre>Near end:  prbs-switch(true)
            prbs-phy-host(true)
-           prbs-switch(false)
-           prbs-phy-host(false)
            Fetch multi-step-test/result/prbs-switch-error-count
-           Fetch multi-step-test/result/prbs-phy-host-error-count</pre>
+           Fetch multi-step-test/result/prbs-phy-host-error-count
+           prbs-switch(false)
+           prbs-phy-host(false)</pre>
 </div>
 </div>
 </dd>
 </dl>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+In a bidirectional test each PRBS checker checks the generator of the
+other end, so a checker counts errors from when the other generator stops
+until it is stopped itself. The error counts are kept when the PRBS is
+stopped, so read the result while both PRBS generators are running. The
+same applies when the generators are started, so the count read first also
+holds errors from before the other generator started. Use the difference
+between two reads taken while both generators are running.
+</td>
+</tr>
+</table>
 </div>
 <div class="sect3">
 <h4 id="_port_isolation"><a class="anchor" href="#_port_isolation"></a>4.3.1. Port Isolation</h4>
@@ -1315,7 +1398,10 @@ engine is active.</p>
 <div class="sect3">
 <h4 id="_switch_side_prbs"><a class="anchor" href="#_switch_side_prbs"></a>4.3.5. Switch-Side PRBS</h4>
 <div class="paragraph">
-<p>Enables the switch-side PRBS generator and checker toward the PHY line side.
+<p>Enables the switch SerDes PRBS generator and checker on the port.
+As for the PRBS generator test, the result is only meaningful on a port where
+the switch SerDes drives the medium directly, such as an SFP port with a direct
+attach cable.
 The accumulated error count is available in the <code>result</code> container while the
 engine is active.</p>
 </div>

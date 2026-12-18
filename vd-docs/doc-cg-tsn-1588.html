@@ -82,7 +82,19 @@
     <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -286,6 +298,9 @@
           <a href="doc-intro.html">latest</a>
         </li>
         <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
           <a href="2026.09/doc-intro.html">2026.09</a>
         </li>
         <li class="version">
@@ -329,6 +344,7 @@
   <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
     <a class="version is-current" href="doc-cg-tsn-1588.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-tsn-1588.html">2026.12</a>
     <a class="version" href="2026.09/doc-cg-tsn-1588.html">2026.09</a>
     <a class="version" href="2026.06/doc-cg-tsn-1588.html">2026.06</a>
     <a class="version" href="2026.03/doc-cg-tsn-1588.html">2026.03</a>
@@ -385,6 +401,11 @@ state. So if there is no servo then the local time will not be adjusted to any
 other remote GMs.</p>
 </div>
 <div class="paragraph">
+<p>The 1PPS shows the time of the LTC it is configured on. TAS and PSFP run on
+LTC 0, so the 1PPS shows the time used by TAS and PSFP only when it is
+configured on LTC 0.</p>
+</div>
+<div class="paragraph">
 <p>The <code>ptp-pin</code> that is used here is just an example and needs to be set according
 to the schematic of the board.</p>
 </div>
@@ -394,7 +415,7 @@ to the schematic of the board.</p>
 <div id="cg-ipatch-req-1pps-generate" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee1588-ptp:ptp/mchp-velocitysp-ptp:ltcs/ltc"
-  : ltc-index: 1
+  : ltc-index: 0
     ptp-pins:
       ptp-pin:
       - index: 4
@@ -414,7 +435,7 @@ to the schematic of the board.</p>
 </div>
 <div id="cg-ipatch-req-1pps-disable" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee1588-ptp:ptp/mchp-velocitysp-ptp:ltcs/ltc[ltc-index='1']"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee1588-ptp:ptp/mchp-velocitysp-ptp:ltcs/ltc[ltc-index='0']"
   :</code></pre>
 </div>
 </div>
@@ -646,8 +667,13 @@ grandmasters.
 <div class="paragraph">
 <p>There are many cases where you want to be able to run different TSN protocols
 like TAS or PSFP on top of the relay. As the relay will not adjust the local
-time it is required to add an end node which will adjust the local time that is
-used by TAS.</p>
+time it is required to add a servo which will adjust the local time that is
+used by TAS and PSFP.</p>
+</div>
+<div class="paragraph">
+<p>TAS and PSFP run on LTC 0. For them to follow the gPTP grandmaster, the servo
+must steer LTC 0. A servo on any other LTC locks that LTC to the grandmaster,
+while TAS and PSFP keep running on a free-running LTC 0.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -664,7 +690,7 @@ used by TAS.</p>
       servo:
       - servo-index: 0
         servo-type: pi
-        ltc-index: 1</code></pre>
+        ltc-index: 0</code></pre>
 </div>
 </div>
 </div>

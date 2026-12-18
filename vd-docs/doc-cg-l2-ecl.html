@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Switch ECL :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
+    <link rel="stylesheet" href="../_/css/site.css">
+    <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="..">VelocityDRIVE™ Software Package Documentation</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="vd-docs" data-version="latest">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Interface</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">TSN</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Management</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mup1.html">MUP1</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mld.html">MLD Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-igmp.html">IGMP Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="_attachments/yang-catalog.html">Yang Catalog</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev22n59a.html">EVB-LAN9692-Hallberg-POC (EV22N59A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-otp-provisioning.html">LAN969x OTP Provisioning</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">SW Debugging</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-regaccess.html">Register Access</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-serdes.html">SerDes tuning</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Support tools</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Technology</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-yang.html">YANG</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Documentation</span>
+    <span class="version">latest</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="doc-intro.html">Documentation</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version">
+          <a href="2025.06/doc-intro.html">2025.06</a>
+        </li>
+        <li class="version">
+          <a href="2025.03/doc-intro.html">2025.03</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
+    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2-ecl.html">ECL</a></li>
+  </ul>
+</nav>
+<div class="page-versions">
+  <button class="version-menu-toggle" title="Show other versions of page">latest</button>
+  <div class="version-menu">
+    <a class="version is-current" href="doc-cg-l2-ecl.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-l2-ecl.html">2026.12</a>
+    <a class="version is-missing" href="2026.09/doc-intro.html">2026.09</a>
+    <a class="version is-missing" href="2026.06/doc-intro.html">2026.06</a>
+    <a class="version is-missing" href="2026.03/doc-intro.html">2026.03</a>
+    <a class="version is-missing" href="2025.12/doc-intro.html">2025.12</a>
+    <a class="version is-missing" href="2025.09/doc-intro.html">2025.09</a>
+    <a class="version is-missing" href="2025.06/doc-intro.html">2025.06</a>
+    <a class="version is-missing" href="2025.03/doc-intro.html">2025.03</a>
+  </div>
+</div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Switch ECL</h1>
+<div class="sect1">
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This document describes egress frame tagging configuration and retrieval of status
+information.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_ecl_rule_filtering"><a class="anchor" href="#_ecl_rule_filtering"></a>2. ECL rule filtering</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Egress Control List</p>
+</div>
+<div class="paragraph">
+<p>Advanced VLAN tagging of transmitted frames can be set up using the Egress Control List
+(ECL) of the switch. For each frame transmitted on an egress port, the ECL is searched until
+a rule matching the egress port and the classified VID of the frame is found. The action of
+the first matching rule determines the VLAN tags of the frame. If no matching rule is found,
+the frame is tagged according to the VLAN configuration of the egress port.</p>
+</div>
+<div class="paragraph">
+<p>By default, the ECL is empty, so all frames are tagged by the VLAN port configuration.</p>
+</div>
+<div class="paragraph">
+<p>The ECL is the egress counterpart of the Ingress Control List (ICL). A rule matches on the
+VID classified for the frame on ingress, so the ingress classification, including the one
+done by ICL rules, selects which ECL rule is hit. A rule VID of zero matches any VID.</p>
+</div>
+<div class="paragraph">
+<p>The rule ID identifies the rule, and the ID zero is not legal. The 'priority' of the rule
+decides the order the rules are matched in, the lowest numerical priority being matched
+first, and it must be unique within the ECL.</p>
+</div>
+<div class="paragraph">
+<p>An ECL rule can push an outer and an inner tag, held by the 'tag-list' of the rule. A tag is
+pushed by virtue of being in the list, and the tag with the lower ID is the outer one, so a
+rule with an empty list can be used to transmit a frame untagged from a port which is a
+tagged member of the VLAN. A rule can hold at most two tags. The TPID, VID, PCP and DEI of a
+pushed tag are selected independently of each other, see the sections below. Beside the
+pushed tags, a rule can increase the number of VLAN tags popped from the frame.<br>
+The 'vid' a rule matches on is held by its 'match-params' container, and the 'tag-list' and
+'tag-pop-cnt-add' are held by its 'actions' container.</p>
+</div>
+<div class="paragraph">
+<p>All parameters for an ECL rule can be found described in the mchp-velocitysp-ecl.yang file.</p>
+</div>
+<div class="paragraph">
+<p>The ECL rules are stored in a TCAM, and one TCAM entry is used per egress port of a rule, so
+the number of rules which can be added depends on the size of the egress port lists.</p>
+</div>
+<div class="paragraph">
+<p>Unlike an ACL rule, an ECL rule has no TX counter.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The ECL is not available on LAN966X (Maserati) systems.
+</td>
+</tr>
+</table>
+</div>
+<div class="sect2">
+<h3 id="_check_initial_ecl_rule_list_is_empty"><a class="anchor" href="#_check_initial_ecl_rule_list_is_empty"></a>2.1. Check initial ECL rule list is empty</h3>
+<div class="paragraph">
+<p>First, let&#8217;s see that the ECL rule list is empty:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : []</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_transmitting_the_frame_untagged"><a class="anchor" href="#_add_an_ecl_rule_transmitting_the_frame_untagged"></a>2.2. Add an ECL rule transmitting the frame untagged</h3>
+<div class="paragraph">
+<p>A rule with an empty 'tag-list' pushes no tag, so the frame is transmitted untagged even if
+the egress port is a tagged member of the VLAN.<br>
+The egress ports are '2' and '3', and the rule VID is zero, matching any classified VID.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-untagged" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 1
+    priority: 1
+    egress-port-list:
+    - '2'
+    - '3'
+    match-params: {}
+    actions: {}</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='1']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 1
+    priority: 1
+    egress-port-list:
+    - '2'
+    - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_pushing_a_tag"><a class="anchor" href="#_add_an_ecl_rule_pushing_a_tag"></a>2.3. Add an ECL rule pushing a tag</h3>
+<div class="paragraph">
+<p>A tag is pushed by adding it to the 'tag-list' of the rule. The 'id' of the entry orders the
+tags, so a single tag is the outer tag of the frame. The 'tpid-select' of the tag can take
+these values:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code>ecl-tpid-port</code>: The tag is pushed according to the VLAN configuration of the egress port.</p>
+</li>
+<li>
+<p><code>ecl-tpid-c</code>: A C-tag with the TPID 0x8100 is pushed.</p>
+</li>
+<li>
+<p><code>ecl-tpid-s</code>: An S-tag with the TPID 0x88A8 is pushed.</p>
+</li>
+<li>
+<p><code>ecl-tpid-custom</code>: A tag with the custom TPID is pushed. The custom TPID is the
+'custom-ethertype' leaf of the bridge configuration.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The 'vid' of the tag is a fixed VID value, and the value zero means the classified VID of the
+frame.<br>
+The following sections all change the same rule, so each <code>iPATCH</code> request replaces the
+previous one.<br>
+If at ingress it is decided to pop tag&#8217;s (pop count not zero) then pushing tag&#8217;s is
+efficiently a replace.<br>
+At ingress the pop count is set to one on a VLAN aware port. The pop count can be altered
+by an ICL entry action.</p>
+</div>
+<div class="sect3">
+<h4 id="_tag_according_to_the_port_configuration"><a class="anchor" href="#_tag_according_to_the_port_configuration"></a>2.3.1. Tag according to the port configuration</h4>
+<div class="paragraph">
+<p>The default 'tpid-select' takes the tag type from the VLAN configuration of the egress port,
+and the tag VID zero is the classified VID of the frame, so this rule pushes the same tag as
+the port configuration does.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-port" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-port" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-port" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_c_tag_with_a_fixed_vid"><a class="anchor" href="#_c_tag_with_a_fixed_vid"></a>2.3.2. C-tag with a fixed VID</h4>
+<div class="paragraph">
+<p>The rule pushes a C-tag with the VID 20, no matter the classified VID of the frame.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-c" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule is changed:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-c" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-c" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_s_tag_with_a_fixed_vid"><a class="anchor" href="#_s_tag_with_a_fixed_vid"></a>2.3.3. S-tag with a fixed VID</h4>
+<div class="paragraph">
+<p>The rule pushes an S-tag with the VID 20.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-s" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule is changed:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-s" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-s" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_custom_tag_with_the_classified_vid"><a class="anchor" href="#_custom_tag_with_the_classified_vid"></a>2.3.4. Custom tag with the classified VID</h4>
+<div class="paragraph">
+<p>The rule pushes a tag with the custom TPID of the bridge and the classified VID of the frame.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-custom" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-custom
+        vid: 0</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule is changed:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-custom" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-custom" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-custom</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_with_fixed_pcp_and_dei"><a class="anchor" href="#_add_an_ecl_rule_with_fixed_pcp_and_dei"></a>2.4. Add an ECL rule with fixed PCP and DEI</h3>
+<div class="paragraph">
+<p>The PCP and the DEI of a pushed tag are selected independently of the TPID and the VID. The
+'pcp-select' can take these values:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code>ecl-pcp-normal</code>: The PCP is the classified PCP of the frame or the value given by the
+PCP encoding table of the egress port.</p>
+</li>
+<li>
+<p><code>ecl-pcp-fixed</code>: The PCP is the fixed 'pcp-value' of the tag.</p>
+</li>
+<li>
+<p><code>ecl-pcp-classified</code>: The PCP is the classified PCP of the frame.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The 'dei-select' takes the values <code>ecl-dei-normal</code>, <code>ecl-dei-fixed-true</code>,
+<code>ecl-dei-fixed-false</code> and <code>ecl-dei-classified</code>. The fixed DEI value is part of the selection,
+so the tag holds no separate DEI value.<br>
+This rule pushes a C-tag with the fixed PCP value 5 and the fixed DEI value one.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-pcp-dei-fixed" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 3
+    priority: 3
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20
+        pcp-select: ecl-pcp-fixed
+        pcp-value: 5
+        dei-select: ecl-dei-fixed-true</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-pcp-dei-fixed" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='3']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-pcp-dei-fixed" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 3
+    priority: 3
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20
+        pcp-select: ecl-pcp-fixed
+        pcp-value: 5
+        dei-select: ecl-dei-fixed-true</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_with_classified_pcp_and_dei"><a class="anchor" href="#_add_an_ecl_rule_with_classified_pcp_and_dei"></a>2.5. Add an ECL rule with classified PCP and DEI</h3>
+<div class="paragraph">
+<p>This rule pushes a C-tag with the PCP and the DEI classified for the frame on ingress.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-pcp-dei-class" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 4
+    priority: 4
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20
+        pcp-select: ecl-pcp-classified
+        dei-select: ecl-dei-classified</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-pcp-dei-class" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='4']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-pcp-dei-class" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 4
+    priority: 4
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 20
+        pcp-select: ecl-pcp-classified
+        dei-select: ecl-dei-classified</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_pushing_two_tags"><a class="anchor" href="#_add_an_ecl_rule_pushing_two_tags"></a>2.6. Add an ECL rule pushing two tags</h3>
+<div class="paragraph">
+<p>A second entry in the 'tag-list' is pushed as the inner tag of the frame, the entry with the
+lower 'id' being the outer one. Both entries have the same parameters.<br>
+This rule pushes an S-tag with the VID 20 as the outer tag and a C-tag with the VID 30 as the
+inner tag.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-double" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 5
+    priority: 5
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20
+      - id: 2
+        tpid-select: ecl-tpid-c
+        vid: 30</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-double" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='5']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-double" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 5
+    priority: 5
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20
+      - id: 2
+        tpid-select: ecl-tpid-c
+        vid: 30</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_matching_a_specific_vid"><a class="anchor" href="#_add_an_ecl_rule_matching_a_specific_vid"></a>2.7. Add an ECL rule matching a specific VID</h3>
+<div class="paragraph">
+<p>A rule VID different from zero matches only the frames classified to that VID.<br>
+This rule pushes an S-tag with the VID 20 for the frames classified to the VID 10.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-rule-vid" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 6
+    priority: 6
+    egress-port-list:
+    - '2'
+    match-params:
+      vid: 10
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-vid" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='6']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-vid" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 6
+    priority: 6
+    egress-port-list:
+    - '2'
+    match-params:
+      vid: 10
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-s
+        vid: 20</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ecl_rule_adding_to_the_tag_pop_count"><a class="anchor" href="#_add_an_ecl_rule_adding_to_the_tag_pop_count"></a>2.8. Add an ECL rule adding to the tag pop count</h3>
+<div class="paragraph">
+<p>The number of VLAN tags popped from the frame is decided on ingress, where it is one for a
+VLAN aware port and can be overruled by an ICL rule. The 'tag-pop-cnt-add' of an ECL rule is
+added to that count on egress.<br>
+This rule pops one tag more than the ingress classification does and pushes the tag of the
+egress port VLAN configuration.<br>
+If the total pop count exceeds the actual number of tags in the frame,
+then the actual number of tags in the frame are popped.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The resulting tag pop count is limited to the range 0-3 by the hardware.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 7
+    priority: 7
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      tag-list:
+      - id: 1
+      tag-pop-cnt-add: 1</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ECL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-ecl-rule-list-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='7']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-ecl-rule-list-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 7
+    priority: 7
+    egress-port-list:
+    - '2'
+    actions:
+      tag-list:
+      - id: 1
+      tag-pop-cnt-add: 1</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_delete_an_ecl_rule"><a class="anchor" href="#_delete_an_ecl_rule"></a>2.9. Delete an ECL rule</h3>
+<div class="paragraph">
+<p>A rule is deleted by an <code>iPATCH</code> request with a null value for the rule.<br>
+Let&#8217;s delete the rule with ID 7.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ecl-rule-del" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list[id='7']"
+  :</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  This page was built using <a href="https://antora.org">Antora</a>
+</footer>
+<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script async src="../_/js/vendor/highlight.js"></script>
+<script src="../_/js/vendor/lunr.js"></script>
+<script src="../_/js/search-ui.js" id="search-ui-script" data-site-root-path=".." data-snippet-length="100" data-stylesheet="../_/css/search.css"></script>
+<script async src="../search-index.js"></script>
+  </body>
+</html>

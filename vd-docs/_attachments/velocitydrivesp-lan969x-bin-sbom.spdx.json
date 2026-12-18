@@ -2,10 +2,10 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "VelocityDRIVE-SP LAN969x binary SBOM (VelocitySP-v2026.09)",
-  "documentNamespace": "https://microchip.com/velocitydrivesp/velocitydrive-sp-lan969x-binary-sbom-762d6b0a-0742-47f1-bdf9-42de619974fc",
+  "name": "VelocityDRIVE-SP LAN969x binary SBOM (VelocitySP-v2026.12)",
+  "documentNamespace": "https://microchip.com/velocitydrivesp/velocitydrive-sp-lan969x-binary-sbom-def77bd0-8a20-466a-bb63-c44dd942c786",
   "creationInfo": {
-    "created": "2026-09-23T13:13:53Z",
+    "created": "2026-12-18T07:57:05Z",
     "creators": [
       "Tool: support/scripts/sbom-spdx",
       "Organization: Microchip Technology Inc."
@@ -15,7 +15,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev09p11a-auto",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV09P11A_AUTO",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -27,7 +27,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev09p11a-auto-dtls",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV09P11A_AUTO_DTLS",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -39,7 +39,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev22n59a-auto",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV22N59A_AUTO",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -51,7 +51,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev22n59a-auto-dtls",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV22N59A_AUTO_DTLS",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -63,7 +63,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev23x71a",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV23X71A",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -75,7 +75,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev23x71a-dtls",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV23X71A_DTLS",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -87,7 +87,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -99,7 +99,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a-auto",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A_AUTO",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -111,7 +111,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a-auto-dtls",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A_AUTO_DTLS",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -123,7 +123,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a-dtls",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A_DTLS",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -135,7 +135,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a-vsc8574-1000base-x",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A_VSC8574_1000BASE_X",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -147,7 +147,7 @@
     {
       "SPDXID": "SPDXRef-img-lan969x-ev89p81a-vsc8574-sgmii",
       "name": "IMG: VelocityDRIVE-SP LAN969x/EV89P81A_VSC8574_SGMII",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -200,7 +200,7 @@
     {
       "SPDXID": "SPDXRef-lan867x-phy",
       "name": "LIB: Microchip LAN867x PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -211,7 +211,7 @@
     {
       "SPDXID": "SPDXRef-lan8814-phy",
       "name": "LIB: Microchip LAN8814 PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -222,7 +222,7 @@
     {
       "SPDXID": "SPDXRef-lan884x-phy",
       "name": "LIB: Microchip LAN884x PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -233,7 +233,7 @@
     {
       "SPDXID": "SPDXRef-lan887x-phy",
       "name": "LIB: Microchip LAN887x PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -244,18 +244,18 @@
     {
       "SPDXID": "SPDXRef-lan8x8x-phy",
       "name": "LIB: Microchip LAN8x8x PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "copyrightText": "Copyright (c) 2004-2023 Microchip Technology Inc. and its subsidiaries.",
-      "description": "Microchip LAN8x8x Ethernet PHY driver."
+      "description": "Microchip LAN8x8x Ethernet PHY driver (also built in the 'all' variant)."
     },
     {
       "SPDXID": "SPDXRef-lm-utils-cbor",
       "name": "LIB: lm_utils CBOR",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -267,7 +267,7 @@
     {
       "SPDXID": "SPDXRef-lmd-atf",
       "name": "LIB: lmd_atf",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "BSD-3-Clause",
@@ -279,7 +279,7 @@
     {
       "SPDXID": "SPDXRef-mesa-api",
       "name": "LIB: MESA",
-      "versionInfo": "v2026.09-SOAK-11-gb755815d3",
+      "versionInfo": "v2026.12-SOAK-30-g7e763cc285",
       "downloadLocation": "git+https://github.com/microchip-ung/mesa.git",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -314,7 +314,7 @@
     {
       "SPDXID": "SPDXRef-os-init-lan969x",
       "name": "BIN: VDSP OS-init LAN969x",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -337,7 +337,7 @@
     {
       "SPDXID": "SPDXRef-reloc-lan969x",
       "name": "BIN: VDSP reloc-loader LAN969x",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -417,7 +417,7 @@
     {
       "SPDXID": "SPDXRef-ut-utils",
       "name": "LIB: ut-utils",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",
@@ -429,7 +429,7 @@
     {
       "SPDXID": "SPDXRef-vdsp-bin-lan969x",
       "name": "BIN: VDSP application LAN969x",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -441,7 +441,7 @@
     {
       "SPDXID": "SPDXRef-vdsp-bin-lan969x-auto",
       "name": "BIN: VDSP application LAN969x/AUTO",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "LicenseRef-VDSP-Binaries",
@@ -453,7 +453,7 @@
     {
       "SPDXID": "SPDXRef-vsc8574-phy",
       "name": "LIB: Microchip VSC8574 PHY",
-      "versionInfo": "VelocitySP-v2026.09",
+      "versionInfo": "VelocitySP-v2026.12",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT",

@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Switch EACL :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
+    <link rel="stylesheet" href="../_/css/site.css">
+    <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="..">VelocityDRIVE™ Software Package Documentation</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="vd-docs" data-version="latest">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Interface</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">TSN</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Management</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mup1.html">MUP1</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mld.html">MLD Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-igmp.html">IGMP Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="_attachments/yang-catalog.html">Yang Catalog</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev22n59a.html">EVB-LAN9692-Hallberg-POC (EV22N59A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-otp-provisioning.html">LAN969x OTP Provisioning</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">SW Debugging</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-regaccess.html">Register Access</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-serdes.html">SerDes tuning</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Support tools</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Technology</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-yang.html">YANG</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Documentation</span>
+    <span class="version">latest</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="doc-intro.html">Documentation</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version">
+          <a href="2025.06/doc-intro.html">2025.06</a>
+        </li>
+        <li class="version">
+          <a href="2025.03/doc-intro.html">2025.03</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
+    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2-eacl.html">EACL</a></li>
+  </ul>
+</nav>
+<div class="page-versions">
+  <button class="version-menu-toggle" title="Show other versions of page">latest</button>
+  <div class="version-menu">
+    <a class="version is-current" href="doc-cg-l2-eacl.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-l2-eacl.html">2026.12</a>
+    <a class="version is-missing" href="2026.09/doc-intro.html">2026.09</a>
+    <a class="version is-missing" href="2026.06/doc-intro.html">2026.06</a>
+    <a class="version is-missing" href="2026.03/doc-intro.html">2026.03</a>
+    <a class="version is-missing" href="2025.12/doc-intro.html">2025.12</a>
+    <a class="version is-missing" href="2025.09/doc-intro.html">2025.09</a>
+    <a class="version is-missing" href="2025.06/doc-intro.html">2025.06</a>
+    <a class="version is-missing" href="2025.03/doc-intro.html">2025.03</a>
+  </div>
+</div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Switch EACL</h1>
+<div class="sect1">
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This document describes the configuration of the Egress Access Control List and the
+retrieval of its status information.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_eacl_rule_filtering"><a class="anchor" href="#_eacl_rule_filtering"></a>2. EACL rule filtering</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Egress Access Control List</p>
+</div>
+<div class="paragraph">
+<p>The Egress Access Control List (EACL) of the switch filters the frames transmitted on an
+egress port. A frame transmitted on several ports, like a flooded or multicast frame, is
+matched against the EACL for each egress port on its own, so a rule can act on the frame
+transmitted on one port and not on the same frame transmitted on other ports. The action of
+the first matching rule decides what happens to the frame on the port. A frame which matches
+no rule is transmitted.</p>
+</div>
+<div class="paragraph">
+<p>By default, the EACL is empty, so all frames are transmitted.</p>
+</div>
+<div class="paragraph">
+<p>The rule ID identifies the rule, and the ID zero is not legal. The 'priority' of the rule
+decides the order the rules are matched in, the lowest numerical priority being matched
+first, and it must be unique within the EACL. The 'egress-port-list' holds the ports whose
+frames the rule is matched against, so a rule with an empty list matches no frame.</p>
+</div>
+<div class="paragraph">
+<p>A rule matches on the parameters of its 'match-params' container:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>'dmac' and 'dmac-mask': The destination MAC address of the frame. Only the bits set in the
+mask are matched.</p>
+</li>
+<li>
+<p>'smac' and 'smac-mask': The source MAC address of the frame.</p>
+</li>
+<li>
+<p>'vid' and 'vid-mask': The VID classified for the frame on ingress.</p>
+</li>
+<li>
+<p>'stream-handle': The handle of the stream identity the frame was identified by on ingress,
+see <a href="doc-cg-tsn-psfp.html" class="xref page">Per Stream Filtering and Policing</a>. The leaf has no default: when it is left out, the rule
+matches the frame independently of the stream it belongs to, including a frame which is
+not identified as belonging to a stream.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>All masks default to zero, so a rule with an empty 'match-params' container matches every
+frame transmitted on its egress ports.</p>
+</div>
+<div class="paragraph">
+<p>The 'forwarding' action of the 'actions' container can take these values:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code>forward</code>: The frame is transmitted on the egress port. This is the default.</p>
+</li>
+<li>
+<p><code>discard</code>: The frame is not transmitted on the egress port.</p>
+</li>
+<li>
+<p><code>mirror</code>: The frame is transmitted on the egress port, and a copy of it is transmitted
+on the port configured with the Mirror Monitor role, see <a href="doc-cg-l2-mirror.html" class="xref page">Mirroring</a>. A
+discarded frame is not mirrored.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Each rule has a 'tx-count' counting the frames matching the rule, which is cleared by
+the 'clear' action of the rule.</p>
+</div>
+<div class="paragraph">
+<p>All parameters for an EACL rule can be found described in the mchp-velocitysp-eacl.yang
+file.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The EACL is not available on LAN966X (Maserati) systems.
+</td>
+</tr>
+</table>
+</div>
+<div class="sect2">
+<h3 id="_check_initial_eacl_rule_list_is_empty"><a class="anchor" href="#_check_initial_eacl_rule_list_is_empty"></a>2.1. Check initial EACL rule list is empty</h3>
+<div class="paragraph">
+<p>First, let&#8217;s see that the EACL rule list is empty:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : []</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_eacl_rule_discarding_frames"><a class="anchor" href="#_add_an_eacl_rule_discarding_frames"></a>2.2. Add an EACL rule discarding frames</h3>
+<div class="paragraph">
+<p>A rule with an empty 'match-params' container matches every frame transmitted on its
+egress ports.<br>
+This rule discards all frames transmitted on the port '2'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-eacl-discard" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 1
+    priority: 1
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the EACL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list-discard" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='1']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list-discard" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 1
+    priority: 1
+    egress-port-list:
+    - '2'
+    tx-count: 0
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_eacl_rule_matching_the_frame_addresses_and_vid"><a class="anchor" href="#_add_an_eacl_rule_matching_the_frame_addresses_and_vid"></a>2.3. Add an EACL rule matching the frame addresses and VID</h3>
+<div class="paragraph">
+<p>This rule discards the frames classified to VID 10 with a destination MAC address in the
+range 01-00-5E-00-00-00 to 01-00-5E-00-00-FF, when they are transmitted on the port '2'.<br>
+The masks select the bits matched, so the last byte of the DMAC is not matched, and the
+SMAC is not matched at all.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-eacl-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    match-params:
+      dmac: 01-00-5E-00-00-00
+      dmac-mask: FF-FF-FF-FF-FF-00
+      vid: 10
+      vid-mask: 4095
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the EACL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 2
+    priority: 2
+    egress-port-list:
+    - '2'
+    tx-count: 0
+    match-params:
+      dmac: 01-00-5E-00-00-00
+      dmac-mask: FF-FF-FF-FF-FF-00
+      vid: 10
+      vid-mask: 4095
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_eacl_rule_matching_a_stream"><a class="anchor" href="#_add_an_eacl_rule_matching_a_stream"></a>2.4. Add an EACL rule matching a stream</h3>
+<div class="paragraph">
+<p>A rule with a 'stream-handle' only matches the frames of the stream identity with that
+handle. The stream identity entries with the same handle are identified as the same stream,
+so the rule matches the frames of all of them. While no stream identity entry has the
+handle, the rule matches no frame.<br>
+This rule discards the frames of the stream with handle 10 when they are transmitted on the
+port '2', so the stream is still transmitted on the other ports.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-eacl-handle" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 3
+    priority: 3
+    egress-port-list:
+    - '2'
+    match-params:
+      stream-handle: 10
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the EACL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list-handle" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='3']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list-handle" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 3
+    priority: 3
+    egress-port-list:
+    - '2'
+    tx-count: 0
+    match-params:
+      stream-handle: 10
+    actions:
+      forwarding: discard</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_eacl_rule_mirroring_frames"><a class="anchor" href="#_add_an_eacl_rule_mirroring_frames"></a>2.5. Add an EACL rule mirroring frames</h3>
+<div class="paragraph">
+<p>The <code>mirror</code> action transmits the frame, and a copy of it on the Mirror Monitor port.<br>
+This rule mirrors the frames transmitted on the port '2'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-eacl-mirror" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 4
+    priority: 4
+    egress-port-list:
+    - '2'
+    match-params: {}
+    actions:
+      forwarding: mirror</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the EACL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list-mirror" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='4']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list-mirror" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list"
+  : id: 4
+    priority: 4
+    egress-port-list:
+    - '2'
+    tx-count: 0
+    actions:
+      forwarding: mirror</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_read_and_clear_the_eacl_rule_counter"><a class="anchor" href="#_read_and_clear_the_eacl_rule_counter"></a>2.6. Read and clear the EACL rule counter</h3>
+<div class="paragraph">
+<p>The 'tx-count' of a rule counts the frames matching the rule on its egress ports,
+whatever the action of the rule.</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-eacl-rule-list-cnt" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='1']/tx-count"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-eacl-rule-list-cnt" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list/tx-count"
+  : 0</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The counter is cleared by the 'clear' action of the rule.</p>
+</div>
+<div class="paragraph">
+<p><code>POST</code> request message:</p>
+</div>
+<div id="cg-post-req-eacl-rule-list-cnt-clear" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='1']/clear"
+  :</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_delete_an_eacl_rule"><a class="anchor" href="#_delete_an_eacl_rule"></a>2.7. Delete an EACL rule</h3>
+<div class="paragraph">
+<p>A rule is deleted by an <code>iPATCH</code> request with a null value for the rule.<br>
+Let&#8217;s delete the rule with ID 4.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-eacl-rule-del" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-eacl:eacl/eacl-rules/rule-list[id='4']"
+  :</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  This page was built using <a href="https://antora.org">Antora</a>
+</footer>
+<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script async src="../_/js/vendor/highlight.js"></script>
+<script src="../_/js/vendor/lunr.js"></script>
+<script src="../_/js/search-ui.js" id="search-ui-script" data-site-root-path=".." data-snippet-length="100" data-stylesheet="../_/css/search.css"></script>
+<script async src="../search-index.js"></script>
+  </body>
+</html>

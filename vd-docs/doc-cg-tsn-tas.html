@@ -82,7 +82,19 @@
     <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -286,6 +298,9 @@
           <a href="doc-intro.html">latest</a>
         </li>
         <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
           <a href="2026.09/doc-intro.html">2026.09</a>
         </li>
         <li class="version">
@@ -329,6 +344,7 @@
   <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
     <a class="version is-current" href="doc-cg-tsn-tas.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-tsn-tas.html">2026.12</a>
     <a class="version" href="2026.09/doc-cg-tsn-tas.html">2026.09</a>
     <a class="version" href="2026.06/doc-cg-tsn-tas.html">2026.06</a>
     <a class="version" href="2026.03/doc-cg-tsn-tas.html">2026.03</a>
@@ -583,6 +599,48 @@ underlying MAC.</p>
       queue-max-sdu: 512</code></pre>
 </div>
 </div>
+<div class="sect2">
+<h3 id="_guard_band_and_transmission_overrun"><a class="anchor" href="#_guard_band_and_transmission_overrun"></a>4.1. Guard Band and transmission overrun</h3>
+<div class="paragraph">
+<p>The scheduler stops starting new frames of a traffic class one Guard Band time
+before its gate closes, so that a frame being transmitted can complete before
+the close. The Guard Band time is given by queue-max-sdu and the link speed:<br></p>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>guard_band_ns = queue-max-sdu * 8 * 10^9 / link_speed_bps</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>A queue-max-sdu of 0 means the maximum size supported by the MAC, which gives a
+Guard Band of about 130 us at 1 Gbit/s.<br></p>
+</div>
+<div class="paragraph">
+<p>Frames are passed from the scheduler into an egress FIFO before they are
+transmitted. A frame that is in the egress FIFO when the Guard Band starts is
+still transmitted, so an interval can carry one frame more than the Guard Band
+alone allows.<br></p>
+</div>
+<div class="paragraph">
+<p>The Guard Band time must be shorter than the shortest time-interval-value in
+which the traffic class is open. If it is longer, the gate is still opened for
+a short time at the start of the interval, and a waiting frame can be started.
+A started frame is always transmitted completely, so it continues past the gate
+close.<br>
+For example, with queue-max-sdu 0 the Guard Band is about 130 us at 1 Gbit/s,
+and a 1450 byte frame (11.76 us on the wire) is transmitted in a 690 ns
+interval, overrunning the gate close by about 11 us.<br></p>
+</div>
+<div class="paragraph">
+<p>To keep a traffic class inside its interval, configure queue-max-sdu to the
+largest frame of the traffic class, so that the Guard Band is shorter than the
+interval. Frames larger than queue-max-sdu are discarded.<br></p>
+</div>
+<div class="paragraph">
+<p>Note that the transmission-overrun counter is not supported, so an overrun
+cannot be read from the queue-max-sdu-table.</p>
+</div>
+</div>
 </div>
 </div>
 <div class="sect1">
@@ -651,6 +709,22 @@ Index 3: Open traffic-class 7 in 90 ms</p>
 <h3 id="_base_time"><a class="anchor" href="#_base_time"></a>5.2. Base Time</h3>
 <div class="paragraph">
 <p>The point in time where the pending Control List becomes Operational.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+TAS runs on the time of LTC 0 (the local time counter used for the TSN
+time domain). When the switch is a gPTP grandmaster, PTP distributes the time of
+LTC 0 and no servo is needed. When the switch is a gPTP follower or relay, a PTP
+servo must steer LTC 0 (<code>ltc-index: 0</code>) for TAS to be aligned to the
+grandmaster. See <a href="doc-cg-tsn-1588.html" class="xref page">PTP/IEEE1588</a>.
+</td>
+</tr>
+</table>
 </div>
 <div class="paragraph">
 <p>Configure the Administrative Base Time to start the list in 20 sec 0 nsec:<br></p>
@@ -868,6 +942,68 @@ new Operational Control List information.<br></p>
 </div>
 <div class="paragraph">
 <p>Observe that the Config Pending has cleared.</p>
+</div>
+<div class="sect2">
+<h3 id="_admin_configuration_not_becoming_operational"><a class="anchor" href="#_admin_configuration_not_becoming_operational"></a>6.1. Admin configuration not becoming operational</h3>
+<div class="paragraph">
+<p>If the Administrative configuration does not become operational after
+config-change is set to true, the reason is an invalid Administrative
+configuration.<br></p>
+</div>
+<div class="paragraph">
+<p>Several leaves of the Gate Parameter Table, including config-change, can be
+written in the same request and in any order. When a leaf is written, the
+other leaves of the request may not be applied yet, so the combined
+Administrative configuration cannot be validated at that point. It is only
+validated by the switch after the whole request is applied, and an invalid
+configuration is not reported in the CoAP response - it is accepted with
+2.04 Changed.<br></p>
+</div>
+<div class="paragraph">
+<p>With gate-enabled true the Administrative configuration is invalid if:<br></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>admin-cycle-time is above supported-cycle-max (less than one second) or
+below 256 ns</p>
+</li>
+<li>
+<p>admin-control-list is empty</p>
+</li>
+<li>
+<p>the sum of time-interval-value in admin-control-list exceeds admin-cycle-time</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The admin-cycle-time is not adjusted into the supported range, and a Control
+List exceeding the cycle time is not truncated.<br></p>
+</div>
+<div class="paragraph">
+<p>An invalid configuration can be detected by reading back the Gate Parameter
+Table after config-change is set to true:<br></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>config-pending is false</p>
+</li>
+<li>
+<p>config-change-time is not updated</p>
+</li>
+<li>
+<p>oper-control-list, oper-cycle-time and oper-base-time are unchanged</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Note that config-change-error is not incremented, as it only counts a
+re-configuration with an Administrative Base Time in the past.<br></p>
+</div>
+<div class="paragraph">
+<p>Correct the Administrative configuration and set config-change to true again.</p>
+</div>
 </div>
 </div>
 </div>

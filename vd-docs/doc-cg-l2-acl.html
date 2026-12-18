@@ -81,8 +81,20 @@
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
   </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
   <li class="nav-item is-current-page" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -286,6 +298,9 @@
           <a href="doc-intro.html">latest</a>
         </li>
         <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
           <a href="2026.09/doc-intro.html">2026.09</a>
         </li>
         <li class="version">
@@ -329,6 +344,7 @@
   <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
     <a class="version is-current" href="doc-cg-l2-acl.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-l2-acl.html">2026.12</a>
     <a class="version" href="2026.09/doc-cg-l2-acl.html">2026.09</a>
     <a class="version" href="2026.06/doc-cg-l2-acl.html">2026.06</a>
     <a class="version" href="2026.03/doc-cg-l2-acl.html">2026.03</a>
@@ -368,6 +384,13 @@ key type of its lookup cannot be hit and reports this in its status.</p>
 supports the most match parameters at the cost of twice the TCAM space. An ACE selects the extended
 key with 'extended-key' in its 'lookup-params' container, which defaults to 'true' and therefore
 agrees with the default key type.</p>
+</div>
+<div class="paragraph">
+<p>The non extended keys of IPv4 and IPv6 frames do not hold the MAC addresses, and the one of IPv6
+frames does not hold the DIP. An ACE with 'extended-key' set to 'false' which matches on the
+'smac' or 'dmac' of an IPv4 or IPv6 frame, or on the 'dip' of an IPv6 frame, is therefore
+rejected, whatever the key types of its lookup. The 'sip' of an IPv6 frame is matched on its lower
+64 bits only.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s read the key types of lookup '0':</p>
@@ -441,8 +464,9 @@ in this lookup reports 'acl-status-inactive':</p>
 <p>Advanced frame processing can be set up using the Access Control List (ACL) of the switch.
 Each rule in the list is called an Access Control Entry (ACE). For each frame received on an ingress port,
 the ACL is searched until an ACE matching the ingress port and frame properties is found.
-The action of the first matching ACE determines the forwarding of the frame. If no matching ACE is found,
-the default action (section 'Port ACL default actions') of the ingress port is used.</p>
+The action of the first matching ACE determines the forwarding of the frame. If no matching ACE is found
+in lookup 0, the default action (section 'Port ACL default actions') of the ingress port is used as the
+action of lookup 0.</p>
 </div>
 <div class="paragraph">
 <p>By default, the ACL is empty and the default port actions allow forwarding of frames.</p>
@@ -854,8 +878,13 @@ The possible egress ports are '1' and '3'.</p>
 <h3 id="_add_an_ace_matching_an_ipv4_not_udptcp_frame"><a class="anchor" href="#_add_an_ace_matching_an_ipv4_not_udptcp_frame"></a>3.5. Add an ACE matching an IPv4 NOT UDP/TCP frame</h3>
 <div class="paragraph">
 <p>When not matching on UDP/TCP:<br>
-    The TCP and UDP sport/dport range is ignored.<br>
-    It is possible to match on IP data value.</p>
+    The TCP and UDP sport/dport range is ignored, but an ACE with a range ending below its start
+    is still rejected.<br>
+    It is possible to match on IP data value, when the ACE matches on the protocol.<br>
+    An ACE matching on the IP data with a 'proto-mask' of '0' is rejected, as the switch
+    cannot match the IP data of such an ACE.<br>
+    An ACE matching on a TCP flag is rejected, as the TCP flags require TCP.<br>
+    The same applies to an IPv6 rule.</p>
 </div>
 <div class="paragraph">
 <p>The ingress port is '3'.<br>
@@ -965,7 +994,13 @@ IP data value is 1234.<br></p>
 <div class="paragraph">
 <p>When matching on UDP:<br>
     The SPORT/DPORT range must be given or it is only matching in SPORT/DPORT value '0'.<br>
-    It is NOT possible to match on IP data value.</p>
+    Give the range 0-65535 to match any SPORT/DPORT.<br>
+    An ACE with a 'sport-max' below its 'sport-min', or a 'dport-max' below its 'dport-min', is
+    rejected, as the switch would ignore the range and match any SPORT/DPORT.<br>
+    The same applies to an IPv6 rule matching on UDP or TCP.<br>
+    An ACE matching on the IP data is rejected, as the switch cannot match the IP data of a
+    UDP frame.<br>
+    An ACE matching on a TCP flag is rejected, as the TCP flags require TCP.</p>
 </div>
 <div class="paragraph">
 <p>The ingress port is '1'.<br>
@@ -1077,7 +1112,13 @@ The possible egress ports are '2' and '3'.<br></p>
 <div class="paragraph">
 <p>When matching on TCP:<br>
     The SPORT/DPORT range must be given or it is only matching in SPORT/DPORT value '0'.<br>
-    It is NOT possible to match on IP data value.</p>
+    Give the range 0-65535 to match any SPORT/DPORT.<br>
+    An ACE with a 'sport-max' below its 'sport-min', or a 'dport-max' below its 'dport-min', is
+    rejected, as the switch would ignore the range and match any SPORT/DPORT.<br>
+    The same applies to an IPv6 rule matching on UDP or TCP.<br>
+    An ACE matching on the IP data is rejected, as the switch cannot match the IP data of a
+    TCP frame.<br>
+    It is possible to match on the TCP flags.</p>
 </div>
 <div class="paragraph">
 <p>The ingress port is '2'.<br>
@@ -1455,22 +1496,23 @@ order, which keeps the two lists free of ordering rules.</p>
 </td>
 <td class="content">
 An ACE with the 'policer' bit of 'enable' set and whose 'policer-index' names a policer
-that has
-not been created discards every frame it matches. Such a policer has never been given a rate, and
-its rate reads as zero, so nothing is allowed through it. This is deliberate: a mismatch between
-the ACEs and the policer list shows up immediately as lost traffic, rather than as traffic that
-quietly passes unpoliced. When policing stops behaving as expected, check that every
+that does not exist discards every frame it matches. This holds on every platform, whether the
+policer was never created or was deleted while the ACE still names it. Access control fails closed:
+a mismatch between the ACEs and the policer list shows up immediately as lost traffic, rather than
+as traffic that quietly passes unpoliced. When policing stops behaving as expected, check that every
 'policer-index' in use names a policer that exists.
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>A policer that was created and then deleted while an ACE still names it behaves almost the same,
-but not exactly: the delete leaves the rate at zero and the burst capacity in place, so the burst
-is still forwarded and only the traffic behind it is policed away. Deleting a policer is therefore
-not a way to stop the traffic of the ACEs that name it; clear the 'policer' bit of 'enable' or
-delete the ACE for that.</p>
+<p>Deleting a policer is not a way to stop policing the traffic of the ACEs that name it: their traffic
+is discarded instead. To stop policing, clear the 'policer' bit of 'enable' or delete the ACE.</p>
+</div>
+<div class="paragraph">
+<p>A policer rate is given either as 'frame-rate' or as 'bit-rate'. A 'bit-rate' is configured in bits
+per second and applied in whole kilobits per second, rounded down, and a read returns the applied
+rate: a 'bit-rate' of 12345 reads back as 12000.</p>
 </div>
 <div class="paragraph">
 <p>The example below creates the policer first.<br>
@@ -1590,7 +1632,73 @@ The ACL police index is '0'.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_an_ace_matching_a_range_of_destination_macs"><a class="anchor" href="#_add_an_ace_matching_a_range_of_destination_macs"></a>3.12. Add an ACE matching a range of destination MACs</h3>
+<h3 id="_stop_policing_an_ace"><a class="anchor" href="#_stop_policing_an_ace"></a>3.12. Stop policing an ACE</h3>
+<div class="paragraph">
+<p>To stop policing the frames that an ACE matches, clear the 'policer' bit of 'enable'. 'enable' is a
+'bits' leaf, and a value with no bits set is the empty string. The 'policer-index' is kept, but it
+is not used while the 'policer' bit is cleared.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ace-policer-clear" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list[lookup='0'][id='10']/\
+     actions/enable"
+  : ''</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the 'policer' bit is cleared:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-acl-rule-list-policer-clear" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-acl2:acl/acl-rules/rule-list[lookup='0'][id='10']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-acl-rule-list-policer-clear" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 10
+    priority: 10
+    ingress-port-list:
+    - '1'
+    status: acl-status-active
+    rx-count: 0
+    lookup-params:
+      extended-key: true
+    common-match-params:
+      icl-acl-link: 0
+      icl-acl-link-mask: 0
+      dmac: 00-00-00-00-00-00
+      dmac-mask: 00-00-00-00-00-00
+      smac: 00-00-00-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+      tagged: any
+      vid: 0
+      vid-mask: 0
+      pcp: 0
+      pcp-mask: 0
+      dei: any
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: none
+      enable: ''
+      policer-index: 0</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ace_matching_a_range_of_destination_macs"><a class="anchor" href="#_add_an_ace_matching_a_range_of_destination_macs"></a>3.13. Add an ACE matching a range of destination MACs</h3>
 <div class="paragraph">
 <p>Let&#8217;s make an ACE that matches any frame type received on a specific port with a range of DMACs.
 The frame will have two egress ports as possible forwarding ports.</p>
@@ -1682,7 +1790,95 @@ does not match.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_an_ace_with_an_explicit_priority_and_mirroring"><a class="anchor" href="#_add_an_ace_with_an_explicit_priority_and_mirroring"></a>3.13. Add an ACE with an explicit priority and mirroring</h3>
+<h3 id="_add_an_ace_matching_an_icl_policy"><a class="anchor" href="#_add_an_ace_matching_an_icl_policy"></a>3.14. Add an ACE matching an ICL policy</h3>
+<div class="paragraph">
+<p>An ICL rule can assign an ACL policy to the frame, and an ACE can match on that policy. This
+links the two rules, so that the ACE only hits the frames already selected by the ICL rule. See
+the ICL section
+<a href="doc-cg-l2-icl.html#_add_an_icl_rule_assigning_an_acl_policy" class="xref page">Add an ICL rule assigning an
+ACL policy</a>.<br>
+The policy is 3, the one assigned by the ICL rule of that section. It is an exact match as the
+'icl-acl-link-mask' is all '1'.<br>
+The ingress ports are '1' and '2'. The possible egress port is '3'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-ace-icl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 19
+    priority: 19
+    ingress-port-list:
+    - '1'
+    - '2'
+    common-match-params:
+      icl-acl-link: 3
+      icl-acl-link-mask: 255
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ACL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-acl-rule-list-icl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-acl2:acl/acl-rules/rule-list[lookup='0'][id='19']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-acl-rule-list-icl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 19
+    priority: 19
+    ingress-port-list:
+    - '1'
+    - '2'
+    status: acl-status-active
+    rx-count: 0
+    lookup-params:
+      extended-key: true
+    common-match-params:
+      icl-acl-link: 3
+      icl-acl-link-mask: 255
+      dmac: 00-00-00-00-00-00
+      dmac-mask: 00-00-00-00-00-00
+      smac: 00-00-00-00-00-00
+      smac-mask: 00-00-00-00-00-00
+      tagged: any
+      vid: 0
+      vid-mask: 0
+      pcp: 0
+      pcp-mask: 0
+      dei: any
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'
+      enable: ''
+      policer-index: 0</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_ace_with_an_explicit_priority_and_mirroring"><a class="anchor" href="#_add_an_ace_with_an_explicit_priority_and_mirroring"></a>3.15. Add an ACE with an explicit priority and mirroring</h3>
 <div class="paragraph">
 <p>The examples above leave 'priority' equal to the ACE 'id'. Let&#8217;s add an ACE that is searched after
 all of them by giving it a higher 'priority' value, and let it copy the matching frames to the port
@@ -1772,7 +1968,7 @@ configured, the frames copied by the 'mirror' bit have nowhere to go and are dis
 </div>
 </div>
 <div class="sect2">
-<h3 id="_read_the_ace_rx_counter"><a class="anchor" href="#_read_the_ace_rx_counter"></a>3.14. Read the ACE RX counter</h3>
+<h3 id="_read_the_ace_rx_counter"><a class="anchor" href="#_read_the_ace_rx_counter"></a>3.16. Read the ACE RX counter</h3>
 <div class="paragraph">
 <p>When there is a match on an ACE, the related RX counter is incremented.</p>
 </div>
@@ -1798,7 +1994,7 @@ configured, the frames copied by the 'mirror' bit have nowhere to go and are dis
 </div>
 </div>
 <div class="sect2">
-<h3 id="_clear_the_ace_rx_counter"><a class="anchor" href="#_clear_the_ace_rx_counter"></a>3.15. Clear the ACE RX counter</h3>
+<h3 id="_clear_the_ace_rx_counter"><a class="anchor" href="#_clear_the_ace_rx_counter"></a>3.17. Clear the ACE RX counter</h3>
 <div class="paragraph">
 <p>The ACE related RX counter can be cleared.</p>
 </div>
@@ -1824,7 +2020,12 @@ configured, the frames copied by the 'mirror' bit have nowhere to go and are dis
 <p>Port based Access Control</p>
 </div>
 <div class="paragraph">
-<p>Per port, there is a default action used if no ACE is matching in the ACL.
+<p>Per port, there is a default action used if no ACE is matching in ACL lookup 0. The default action
+is the result of lookup 0, so an ACE hit in lookup 0 replaces it, while the actions of ACEs hit in
+lookups 1 and 2 are combined with it.
+A default action with 'forwarding' 'redirect' is final: the 'filter' and 'redirect' actions of ACEs
+hit in lookups 1 and 2 do not change the egress ports, although those ACEs still count the frame.
+See <a href="doc-cg-l2-tcam.html#_how_actions_are_aggregated" class="xref page">How actions are aggregated</a>.
 The possible actions are an egress port list, a policer pointer and copying the frame to the port
 configured as mirror monitor.
 The action parameters are the same as the ones in the 'actions' container of an ACE.</p>
@@ -2034,7 +2235,10 @@ The policer index is 1.<br></p>
 <div class="sect2">
 <h3 id="_read_the_rx_counter"><a class="anchor" href="#_read_the_rx_counter"></a>4.5. Read the RX counter</h3>
 <div class="paragraph">
-<p>When the default action is used, the related RX counter is incremented.</p>
+<p>When the default action is used, the related RX counter is incremented. It counts every frame
+received on the port that matches no ACE in lookup 0, whatever the default action is, also when
+<code>forwarding</code> is <code>none</code>. An inactive ACE is not in the switch, so a frame that matches only an
+inactive ACE is counted here, and not by the ACE.</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>

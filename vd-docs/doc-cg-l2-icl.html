@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Switch ICL :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
+    <link rel="stylesheet" href="../_/css/site.css">
+    <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="..">VelocityDRIVE™ Software Package Documentation</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="vd-docs" data-version="latest">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Interface</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">TSN</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Management</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mup1.html">MUP1</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mld.html">MLD Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-igmp.html">IGMP Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="_attachments/yang-catalog.html">Yang Catalog</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev22n59a.html">EVB-LAN9692-Hallberg-POC (EV22N59A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-otp-provisioning.html">LAN969x OTP Provisioning</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">SW Debugging</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-regaccess.html">Register Access</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-serdes.html">SerDes tuning</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Support tools</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Technology</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-yang.html">YANG</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Documentation</span>
+    <span class="version">latest</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="doc-intro.html">Documentation</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version">
+          <a href="2025.06/doc-intro.html">2025.06</a>
+        </li>
+        <li class="version">
+          <a href="2025.03/doc-intro.html">2025.03</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
+    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2-icl.html">ICL</a></li>
+  </ul>
+</nav>
+<div class="page-versions">
+  <button class="version-menu-toggle" title="Show other versions of page">latest</button>
+  <div class="version-menu">
+    <a class="version is-current" href="doc-cg-l2-icl.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-l2-icl.html">2026.12</a>
+    <a class="version is-missing" href="2026.09/doc-intro.html">2026.09</a>
+    <a class="version is-missing" href="2026.06/doc-intro.html">2026.06</a>
+    <a class="version is-missing" href="2026.03/doc-intro.html">2026.03</a>
+    <a class="version is-missing" href="2025.12/doc-intro.html">2025.12</a>
+    <a class="version is-missing" href="2025.09/doc-intro.html">2025.09</a>
+    <a class="version is-missing" href="2025.06/doc-intro.html">2025.06</a>
+    <a class="version is-missing" href="2025.03/doc-intro.html">2025.03</a>
+  </div>
+</div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Switch ICL</h1>
+<div class="sect1">
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This document describes ingress frame classification configuration and retrieval of status
+information.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The ICL is not available on LAN966X (Maserati) systems.
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_icl_key_types"><a class="anchor" href="#_icl_key_types"></a>2. ICL key types</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The ICL rules are stored in a TCAM, and the key that is generated for an ICL lookup is configured
+per lookup and covers all ports. The 'key-type' and the 'address-type' decide which match
+parameters a rule is able to use. The key types and the ICL rules are configured independently of
+each other, in any order, and a rule which does not agree with the key type of its lookup cannot
+be hit and reports this in its status.</p>
+</div>
+<div class="paragraph">
+<p>The match parameters supported by each key type are described in the 'icl-key-type' and
+'icl-address-type' types of the mchp-velocitysp-icl.yang file. All lookups default to
+'icl-key-mac-ip-addr', the large key, which supports all match parameters, and to
+'icl-address-source'.</p>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s read the default key type of lookup 0:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-key-type" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-key-types/lookup[index='0']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-key-type" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-key-types/lookup"
+  : index: 0
+    key-type: icl-key-mac-ip-addr
+    address-type: icl-address-source</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s select the DOUBLE_TAG key with the destination addresses for lookup 0. A rule in this
+lookup which does not agree with this key type can then no longer be hit, so it reports
+'icl-status-inactive':</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-key-type" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-key-types/lookup"
+  : index: 0
+    key-type: icl-key-double-tag
+    address-type: icl-address-destination</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the key type is changed:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-key-type-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-key-types/lookup[index='0']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-key-type-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-key-types/lookup"
+  : index: 0
+    key-type: icl-key-double-tag
+    address-type: icl-address-destination</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Finally, the default key type of lookup 0 is restored, so that the rules added in the following
+sections can use the MAC addresses of the MAC_IP_ADDR key:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-key-type-default" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-key-types/lookup"
+  : index: 0
+    key-type: icl-key-mac-ip-addr
+    address-type: icl-address-source</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_icl_rule_filtering"><a class="anchor" href="#_icl_rule_filtering"></a>3. ICL rule filtering</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Ingress Control List</p>
+</div>
+<div class="paragraph">
+<p>Advanced ingress frame processing can be set up using the Ingress Control List (ICL) of the
+switch. For each frame received on an ingress port, the ICL is searched until a rule matching
+the ingress port and frame properties is found. The action of the first matching rule is
+applied to the frame. If no matching rule is found, the frame is classified by the normal port
+and VLAN configuration.</p>
+</div>
+<div class="paragraph">
+<p>By default, the ICL is empty, so all frames are classified normally.</p>
+</div>
+<div class="paragraph">
+<p>An ICL rule is identified by two keys, 'lookup' and 'id'. The 'lookup' selects the ICL lookup
+that the rule is programmed into, so the same 'id' can be used once per lookup, and the ID zero
+is not legal. A frame is matched against every lookup, so a rule in each lookup can match the
+same frame.</p>
+</div>
+<div class="paragraph">
+<p>Within a lookup, the search order is given by the 'priority'. The lowest 'priority' value is
+searched first, and the value must be unique within the lookup - configuring a rule with a
+'priority' that is already in use is rejected. The 'priority' defaults to zero.</p>
+</div>
+<div class="paragraph">
+<p>The read-only 'status' reports whether the rule can be hit at all. It is 'icl-status-inactive'
+when the 'lookup-params' of the rule do not agree with the key type of its lookup. See section
+'ICL key types'.</p>
+</div>
+<div class="paragraph">
+<p>An ICL rule is divided into two parts - the matching key and the action.<br>
+The matching key has the common parameters in the 'common-match-params' container, and the
+parameters that are related to the frame type selected in the matching 'frame-&#8230;&#8203;' container.<br>
+The action parameters are in the 'actions' container and are common, independent of the selected
+frame type.<br>
+Some parameters xxx have a related xxx-mask parameter. In this xxx-mask, any bit position with
+a '0' is matched as a 'don&#8217;t-care', meaning both '0' and '1' in this position generate a match.</p>
+</div>
+<div class="paragraph">
+<p>Beside the forwarding action, an ICL rule can change the classified VID, PCP, DEI, priority, DP
+and DSCP of the frame and the number of VLAN tags popped at egress. A rule can also assign an
+ACL policy, which links the rule to an ACL rule matching on that policy, and generate a generic
+key, which links the rule to a rule in one of the following lookups.</p>
+</div>
+<div class="paragraph">
+<p>Unlike an ACL rule, an ICL rule has no RX counter.</p>
+</div>
+<div class="paragraph">
+<p>All parameters for an ICL rule can be found described in the mchp-velocitysp-icl.yang file.</p>
+</div>
+<div class="sect2">
+<h3 id="_check_initial_icl_rule_list_is_empty"><a class="anchor" href="#_check_initial_icl_rule_list_is_empty"></a>3.1. Check initial ICL rule list is empty</h3>
+<div class="paragraph">
+<p>First, let&#8217;s see that the ICL rule list is empty:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : []</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_any_frame"><a class="anchor" href="#_add_an_icl_rule_matching_any_frame"></a>3.2. Add an ICL rule matching any frame</h3>
+<div class="paragraph">
+<p>Let&#8217;s make a simple rule that matches any frame received on a set of ports.<br>
+The ingress ports are '1' and '2'.</p>
+</div>
+<div class="sect3">
+<h4 id="_forward_action_filtering"><a class="anchor" href="#_forward_action_filtering"></a>3.2.1. Forward action 'filtering'</h4>
+<div class="paragraph">
+<p>An ICL rule with the forwarding action 'filter' is meaning that the normal forwarding port mask
+is ANDed with the 'egress-port-list'.
+In this case the forwarding port mask is restricted to '3'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-any-filt" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 1
+    priority: 1
+    ingress-port-list:
+    - '1'
+    - '2'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule list is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='1']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-0" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 1
+    priority: 1
+    ingress-port-list:
+    - '1'
+    - '2'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_forward_action_redirect"><a class="anchor" href="#_forward_action_redirect"></a>3.2.2. Forward action 'redirect'</h4>
+<div class="paragraph">
+<p>An ICL rule with the forwarding action 'redirect' is meaning that the normal forwarding port
+mask is replaced with the 'egress-port-list'.
+In this case the forwarding port mask is set to '3'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-any-redir" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 1
+    priority: 1
+    ingress-port-list:
+    - '1'
+    - '2'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: redirect
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is changed:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-redir" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='1']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-redir" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 1
+    priority: 1
+    ingress-port-list:
+    - '1'
+    - '2'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: redirect
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_a_specific_mac"><a class="anchor" href="#_add_an_icl_rule_matching_a_specific_mac"></a>3.3. Add an ICL rule matching a specific MAC</h3>
+<div class="paragraph">
+<p>The rule matches on the source MAC address of the frame.<br>
+The ingress port is '1' and the possible egress ports are '2' and '3'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-smac" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 2
+    priority: 2
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-00-00-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-smac" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='2']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-smac" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 2
+    priority: 2
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    common-match-params:
+      smac: 00-00-00-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_a_multicast_dmac"><a class="anchor" href="#_add_an_icl_rule_matching_a_multicast_dmac"></a>3.4. Add an ICL rule matching a multicast DMAC</h3>
+<div class="paragraph">
+<p>Instead of matching on a specific destination MAC address, a rule can match on the multicast or
+the broadcast bit of the address.<br>
+This rule restricts the forwarding of multicast frames received on port '1' to port '2'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-mc" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 3
+    priority: 3
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      multicast: one
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-mc" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='3']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-mc" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 3
+    priority: 3
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    common-match-params:
+      multicast: one
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_a_specific_frame_type"><a class="anchor" href="#_add_an_icl_rule_matching_a_specific_frame_type"></a>3.5. Add an ICL rule matching a specific frame type</h3>
+<div class="paragraph">
+<p>A rule of the 'frame-etype' type matches on the Ethernet Type of a frame which is neither IPv4
+nor IPv6.<br>
+This rule matches the PTP Ethernet Type 0x88F7 (35063).</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-etype" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 4
+    priority: 4
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-etype:
+      etype: 35063
+      etype-mask: 65535
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-etype" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='4']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-etype" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 4
+    priority: 4
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-etype:
+      etype: 35063
+      etype-mask: 65535
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_an_ipv4_udp_frame"><a class="anchor" href="#_add_an_icl_rule_matching_an_ipv4_udp_frame"></a>3.6. Add an ICL rule matching an IPv4 UDP frame</h3>
+<div class="paragraph">
+<p>A rule of the 'frame-ipv4' type matches on the IPv4 header of the frame. The UDP/TCP port
+ranges are matched when 'proto' selects UDP (17) or TCP (6).<br>
+This rule matches an IPv4 UDP frame from the 10.0.0.0/8 subnet with a destination port in the
+range 67 to 68 (DHCP).</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-ipv4-udp" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 5
+    priority: 5
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-ipv4:
+      sip: 10.0.0.0/8
+      proto: 17
+      proto-mask: 255
+      dport-min: 67
+      dport-max: 68
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-ipv4" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='5']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-ipv4" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 5
+    priority: 5
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-ipv4:
+      sip: 10.0.0.0/8
+      proto: 17
+      proto-mask: 255
+      dport-min: 67
+      dport-max: 68
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_an_ipv6_frame"><a class="anchor" href="#_add_an_icl_rule_matching_an_ipv6_frame"></a>3.7. Add an ICL rule matching an IPv6 frame</h3>
+<div class="paragraph">
+<p>A rule of the 'frame-ipv6' type matches on the IPv6 header of the frame.<br>
+This rule matches an IPv6 frame from the 1:2:3:4::/64 subnet with a DSCP value in the range 10
+to 20.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-ipv6" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 6
+    priority: 6
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-ipv6:
+      sip: 1:2:3:4::/64
+      dscp-min: 10
+      dscp-max: 20
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-ipv6" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='6']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-ipv6" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 6
+    priority: 6
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-ipv6:
+      sip: 1:2:3:4::/64
+      dscp-min: 10
+      dscp-max: 20
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_matching_a_double_tagged_frame"><a class="anchor" href="#_add_an_icl_rule_matching_a_double_tagged_frame"></a>3.8. Add an ICL rule matching a double tagged frame</h3>
+<div class="paragraph">
+<p>Unlike an ACL rule, an ICL rule can match on the two outermost VLAN tags of the frame. The
+'tag-list' holds up to two tags, and the entry with the lower 'id' is the outer tag. A single
+entry is always the outer tag, so a rule matching on the inner tag only must have an entry with
+default values, which matches any tag, in front of it. A rule without a 'tag-list' matches any
+tag.<br>
+This rule matches a frame with an outer S-TAG with VID 100 and an inner C-TAG with VID 200.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-tags" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 7
+    priority: 7
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        s-tagged: one
+        vid: 100
+        vid-mask: 4095
+      - id: 2
+        tagged: one
+        s-tagged: zero
+        vid: 200
+        vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-tags" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='7']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-tags" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 7
+    priority: 7
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        s-tagged: one
+        vid: 100
+        vid-mask: 4095
+      - id: 2
+        tagged: one
+        s-tagged: zero
+        vid: 200
+        vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_classifying_vid_pcp_and_dei"><a class="anchor" href="#_add_an_icl_rule_classifying_vid_pcp_and_dei"></a>3.9. Add an ICL rule classifying VID, PCP and DEI</h3>
+<div class="paragraph">
+<p>The classified VID, PCP and DEI of the frame can be overwritten by the rule. Each of the three
+values has an enable parameter, so they can be overwritten independently.<br>
+This rule classifies the frames received on port '1' to VID 100, PCP 3 and DEI 1.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-class-tag" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 8
+    priority: 8
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      enable: vid pcp dei
+      vid-value: 100
+      pcp-value: 3
+      dei-value: true</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-class-tag" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='8']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-class-tag" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 8
+    priority: 8
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      enable: vid pcp dei
+      vid-value: 100
+      pcp-value: 3
+      dei-value: true</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_popping_the_vlan_tags"><a class="anchor" href="#_add_an_icl_rule_popping_the_vlan_tags"></a>3.10. Add an ICL rule popping the VLAN tags</h3>
+<div class="paragraph">
+<p>The number of VLAN tags popped from the frame can be overwritten by the rule. On a VLAN aware
+port, the tag pop count is 1 by default.<br>
+This rule pops the two outermost VLAN tags of the frames received on port '1'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 9
+    priority: 9
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      enable: tag-pop
+      tag-pop-cnt: 2</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='9']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-tag-pop" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 9
+    priority: 9
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      enable: tag-pop
+      tag-pop-cnt: 2</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_classifying_priority_dp_and_dscp"><a class="anchor" href="#_add_an_icl_rule_classifying_priority_dp_and_dscp"></a>3.11. Add an ICL rule classifying priority, DP and DSCP</h3>
+<div class="paragraph">
+<p>The classified priority, drop precedence (DP) and DSCP of the frame can be overwritten by the
+rule. The classified priority selects the egress queue of the frame, and the classified DP is
+used by the ingress policers and the egress queue shapers.<br>
+This rule classifies the frames received on port '1' to priority 5, DP 2 and DSCP 46 (EF).</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-class-qos" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 10
+    priority: 10
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      enable: priority dp dscp
+      priority-value: 5
+      dp-value: 2
+      dscp-value: 46</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-class-qos" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='10']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-class-qos" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 10
+    priority: 10
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      enable: priority dp dscp
+      priority-value: 5
+      dp-value: 2
+      dscp-value: 46</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_assigning_an_acl_policy"><a class="anchor" href="#_add_an_icl_rule_assigning_an_acl_policy"></a>3.12. Add an ICL rule assigning an ACL policy</h3>
+<div class="paragraph">
+<p>An ICL rule can assign an ACL policy to the frame, and an ACL rule can match on that policy.
+This makes it possible to link an ICL rule to an ACL rule, so that the ACL rule only hits the
+frames already selected by the ICL rule. See the ACL section
+<a href="doc-cg-l2-acl.html#_add_an_ace_matching_an_icl_policy" class="xref page">Add an
+ACE matching an ICL policy</a>.<br>
+This rule assigns the ACL policy 3 to the frames received on port '1'.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-acl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 11
+    priority: 11
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      acl-policy: 3</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-acl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='11']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-acl-policy" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 11
+    priority: 11
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      acl-policy: 3</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_add_an_icl_rule_in_another_lookup"><a class="anchor" href="#_add_an_icl_rule_in_another_lookup"></a>3.13. Add an ICL rule in another lookup</h3>
+<div class="paragraph">
+<p>The lookups are searched independently, so a frame can hit one rule in each of them.<br>
+This rule is added to lookup 1.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-lookup" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 13
+    priority: 13
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-lookup" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='1'][id='13']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-lookup" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 13
+    priority: 13
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_link_two_lookups_using_the_generic_key"><a class="anchor" href="#_link_two_lookups_using_the_generic_key"></a>3.14. Link two lookups using the generic key</h3>
+<div class="paragraph">
+<p>A rule can generate a generic key (GKEY), and a rule in one of the following lookups can match
+on it. This makes it possible to link two lookups, so that the rule in the second lookup only
+hits the frames already selected by the rule in the first lookup. The 'gkey-type' selects
+whether the generated value replaces the current generic key or is added to it.</p>
+</div>
+<div class="paragraph">
+<p>First, a rule in lookup 0 replaces the generic key with 0x1234 (4660):</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-gkey-gen" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 14
+    priority: 14
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      gkey-type: replace
+      gkey-value: 4660</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-gkey-gen" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='0'][id='14']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-gkey-gen" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 14
+    priority: 14
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    frame-any:
+      any:
+      -
+    actions:
+      gkey-type: replace
+      gkey-value: 4660</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then a rule in lookup 1 matches on the generic key and restricts the forwarding to port '3':</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-gkey-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 15
+    priority: 15
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      gkey: 4660
+      gkey-mask: 65535
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s see that the ICL rule is created:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-icl-rule-list-gkey-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='1'][id='15']"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-icl-rule-list-gkey-match" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 15
+    priority: 15
+    ingress-port-list:
+    - '1'
+    status: icl-status-active
+    common-match-params:
+      gkey: 4660
+      gkey-mask: 65535
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_delete_an_icl_rule"><a class="anchor" href="#_delete_an_icl_rule"></a>3.15. Delete an ICL rule</h3>
+<div class="paragraph">
+<p>A rule is deleted by an <code>iPATCH</code> request with a null value for the rule.<br>
+Let&#8217;s delete the rule with ID 15.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-icl-rule-del" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list[lookup='1'][id='15']"
+  :</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  This page was built using <a href="https://antora.org">Antora</a>
+</footer>
+<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script async src="../_/js/vendor/highlight.js"></script>
+<script src="../_/js/vendor/lunr.js"></script>
+<script src="../_/js/search-ui.js" id="search-ui-script" data-site-root-path=".." data-snippet-length="100" data-stylesheet="../_/css/search.css"></script>
+<script async src="../search-index.js"></script>
+  </body>
+</html>

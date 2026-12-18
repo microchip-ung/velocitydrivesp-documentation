@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Switch control lists overview :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
+    <link rel="stylesheet" href="../_/css/site.css">
+    <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="..">VelocityDRIVE™ Software Package Documentation</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="vd-docs" data-version="latest">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Interface</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">TSN</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Management</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mup1.html">MUP1</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mld.html">MLD Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-igmp.html">IGMP Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="_attachments/yang-catalog.html">Yang Catalog</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev22n59a.html">EVB-LAN9692-Hallberg-POC (EV22N59A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-otp-provisioning.html">LAN969x OTP Provisioning</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">SW Debugging</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-regaccess.html">Register Access</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-serdes.html">SerDes tuning</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Support tools</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Technology</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-yang.html">YANG</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Documentation</span>
+    <span class="version">latest</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="doc-intro.html">Documentation</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version">
+          <a href="2025.06/doc-intro.html">2025.06</a>
+        </li>
+        <li class="version">
+          <a href="2025.03/doc-intro.html">2025.03</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
+    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2-tcam.html">Control lists overview</a></li>
+  </ul>
+</nav>
+<div class="page-versions">
+  <button class="version-menu-toggle" title="Show other versions of page">latest</button>
+  <div class="version-menu">
+    <a class="version is-current" href="doc-cg-l2-tcam.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-l2-tcam.html">2026.12</a>
+    <a class="version is-missing" href="2026.09/doc-intro.html">2026.09</a>
+    <a class="version is-missing" href="2026.06/doc-intro.html">2026.06</a>
+    <a class="version is-missing" href="2026.03/doc-intro.html">2026.03</a>
+    <a class="version is-missing" href="2025.12/doc-intro.html">2025.12</a>
+    <a class="version is-missing" href="2025.09/doc-intro.html">2025.09</a>
+    <a class="version is-missing" href="2025.06/doc-intro.html">2025.06</a>
+    <a class="version is-missing" href="2025.03/doc-intro.html">2025.03</a>
+  </div>
+</div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Switch control lists overview</h1>
+<div class="sect1">
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This document gives an overview of the four rule based frame processing features of the switch,
+describes how they work together, and shows use cases combining them.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The Ingress Control List (ICL) classifies frames on ingress. It can change the classified VID,
+PCP, DEI, priority, DP and DSCP of a frame, the number of VLAN tags popped, and the forwarding
+of the frame. See <a href="doc-cg-l2-icl.html" class="xref page">the ICL guide</a>.</p>
+</li>
+<li>
+<p>The Access Control List (ACL) filters frames on ingress. It can change the forwarding of a
+frame, police it and mirror it, and it counts the frames each rule matches. See
+<a href="doc-cg-l2-acl.html" class="xref page">the ACL guide</a>.</p>
+</li>
+<li>
+<p>The Egress Access Control List (EACL) filters frames on egress. It decides whether a frame is
+transmitted on an egress port, and it can mirror the frames transmitted on the port and count
+the frames each rule matches. See <a href="doc-cg-l2-eacl.html" class="xref page">the EACL guide</a>.</p>
+</li>
+<li>
+<p>The Egress Control List (ECL) tags frames on egress. It decides the VLAN tags a frame is
+transmitted with. See <a href="doc-cg-l2-ecl.html" class="xref page">the ECL guide</a>.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The four features are processed in this order for every frame:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>ingress port
+    |
+ICL lookups 0-2
+    |
+ACL lookups 0-2
+    |
+forwarding
+    |
+EACL
+    |
+ECL
+    |
+egress port</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Each feature stores its rules in its own TCAM, so the rules of one feature do not use the resources of
+another.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The ICL, the EACL and the ECL are not available on LAN966X (Maserati) systems. On these
+systems the ACL is the only rule based feature, and only ACL lookup 0 is available.
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_basic_description"><a class="anchor" href="#_basic_description"></a>2. Basic description</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_rules_lookups_and_priorities"><a class="anchor" href="#_rules_lookups_and_priorities"></a>2.1. Rules, lookups and priorities</h3>
+<div class="paragraph">
+<p>The ICL and the ACL are each divided into three lookups. A rule is identified by
+its 'lookup' and its 'id', and it is programmed into the lookup it names. The EACL and the ECL
+each have a single lookup, so an EACL or ECL rule is identified by its 'id' only.</p>
+</div>
+<div class="paragraph">
+<p>Within a lookup, the rules are searched in the order of their 'priority', the lowest value first.
+The 'priority' must be unique within the lookup. The search stops at the first rule matching the
+frame, and the actions of that rule are applied. A rule can have several actions, for instance
+both a forwarding action and a VID classification.</p>
+</div>
+<div class="paragraph">
+<p>The lookups are searched independently of each other. A frame is matched against every lookup,
+so a rule in each lookup can match the same frame. A frame received on a system supporting all
+features can hit up to three ICL rules and three ACL rules, and on each egress port it is
+transmitted on, one EACL rule and one ECL rule.</p>
+</div>
+<div class="paragraph">
+<p>When no rule of a lookup matches the frame, the lookup changes nothing. ACL lookup 0 is the
+exception: when no ACE in lookup 0 matches the frame, the default actions of the ingress port are
+used as the action of lookup 0. See
+<a href="doc-cg-l2-acl.html#_port_acl_default_actions" class="xref page">Port ACL default actions</a>.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_key_types_and_rule_status"><a class="anchor" href="#_key_types_and_rule_status"></a>2.2. Key types and rule status</h3>
+<div class="paragraph">
+<p>The key type which is generated for an ICL or an ACL lookup is configured per lookup and covers all
+ports. The key type decides which match parameters a rule in the lookup can use, and the size of
+the key decides how much TCAM space a rule uses. A large key supports more match parameters.</p>
+</div>
+<div class="paragraph">
+<p>The key types and the rules are configured independently of each other, in any order. A rule
+which does not agree with the key type of its lookup is accepted, but cannot be hit. This is
+reported by the read-only 'status' of the rule, which is 'icl-status-inactive' or
+'acl-status-inactive'. When a rule does not behave as expected, check its 'status' first.</p>
+</div>
+<div class="paragraph">
+<p>The EACL and the ECL have no key type. An EACL rule matches on the egress port, the DMAC, the
+SMAC, the classified VID and the stream handle. An ECL rule matches on the egress port and the
+classified VID only, and one TCAM entry is used per port in its 'egress-port-list'.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_how_actions_are_aggregated"><a class="anchor" href="#_how_actions_are_aggregated"></a>2.3. How actions are aggregated</h3>
+<div class="paragraph">
+<p>The actions of all the rules hit by a frame are combined:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The ICL lookups are processed first, in the order of the lookup number. Each ICL lookup that
+hits applies its action to the classification of the frame. When rules in more than one lookup
+change the same value, the rule in the last lookup overwrites the value set by the earlier
+ones. Values which are not selected in the 'enable' parameter of a rule are not changed by that
+rule, so a value set by an earlier lookup is kept.</p>
+</li>
+<li>
+<p>The ACL lookups are processed after the ICL. An ACE matches on the classified values (VID - PCP - DEI), so it
+sees the classification done by the ICL. Each ACL lookup that hits applies its action to the
+frame, so one lookup can police a frame and another mirror it. When rules in more than one ACL
+lookup set the same action, for instance the 'policer-index', the last one processed takes
+effect. Once an ACE has enabled policing, a later ACE cannot disable it, and a frame is policed by one
+ACL policer at most.</p>
+</li>
+<li>
+<p>The forwarding actions 'filter' and 'redirect' act on the set of egress ports of the frame,
+as calculated by the earlier lookups:</p>
+<div class="ulist">
+<ul>
+<li>
+<p>A 'filter' action ANDs the set with the 'egress-port-list' of the rule. The filtering of rules
+in several lookups, ICL and ACL, is combined, so a frame can only be forwarded to a port which
+is in the 'egress-port-list' of every filtering rule hit. An empty 'egress-port-list' discards
+the frame.</p>
+</li>
+<li>
+<p>A 'redirect' action replaces the set with the 'egress-port-list' of the rule, and the set is
+then final: a 'filter' or 'redirect' action of a later lookup, ICL or ACL, does not change it.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>The EACL is searched on each egress port the frame is forwarded to. The EACL rule hit decides
+whether the frame is transmitted on that port, and whether a copy of it is sent to the Mirror
+Monitor port. A frame which is not forwarded to a port, for instance because an ACL rule
+filtered it, is not seen by the EACL on that port.</p>
+</li>
+<li>
+<p>The ECL is searched on each egress port the frame is transmitted on. The ECL rule hit decides the
+tags of the frame on that port, and its 'tag-pop-cnt-add' is added to the pop count classified
+on ingress.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_how_lookups_and_features_are_linked"><a class="anchor" href="#_how_lookups_and_features_are_linked"></a>2.4. How lookups and features are linked</h3>
+<div class="paragraph">
+<p>A rule can be made to hit only the frames already selected by a rule in an earlier lookup or
+feature. There are four ways to link rules:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>ICL to ICL, the generic key.</strong> An ICL rule sets a generic key (GKEY) with its 'gkey-type' and
+'gkey-value' actions. The 'gkey-type' selects whether the value replaces the current generic key
+or is added to it. A rule in one of the following ICL lookups matches the generic key with
+'gkey' and 'gkey-mask' in its 'common-match-params'.</p>
+</li>
+<li>
+<p><strong>ICL to ACL, the ACL policy.</strong> An ICL rule sets an ACL policy number with its 'acl-policy' action.
+An ACE matches the policy number with 'icl-acl-link' and 'icl-acl-link-mask' in its
+'common-match-params'. With the default mask of '0', an ACE matches any policy number.</p>
+</li>
+<li>
+<p><strong>ICL to EACL and ECL, the classified VID.</strong> The EACL and the ECL rule are selected by the VID the
+frame is classified to on ingress, which the ICL can change with its 'vid' action. An ECL rule
+VID of zero matches any VID, and so does an EACL rule with the default 'vid-mask' of '0'.</p>
+</li>
+<li>
+<p><strong>Stream identification to EACL, the stream handle.</strong> An EACL rule with a 'stream-handle' only
+matches the frames identified on ingress by a stream identity entry with that handle, see
+<a href="doc-cg-tsn-psfp.html" class="xref page">PSFP</a>. As the 'tx-count' of the rule counts the frames it matches,
+a rule on the stream handle with the 'forward' action counts the frames of the stream
+transmitted on its egress ports, without changing their forwarding. The rule has one counter
+for all its egress ports, so counting the stream per egress port takes one rule per port.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>A link is a match parameter like any other, so a linked rule still has to match the rest of its
+key. A rule matching on a generic key, an ACL policy or a stream handle that nothing on ingress
+generates is never hit.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_notable_differences_between_the_icl_and_the_acl"><a class="anchor" href="#_notable_differences_between_the_icl_and_the_acl"></a>2.5. Notable differences between the ICL and the ACL</h3>
+<div class="paragraph">
+<p>Both features match on the ingress port and on the frame, and both can filter and redirect a
+frame. They differ in what they match on and in what they do to the frame.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 1. Matching</caption>
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top"></th>
+<th class="tableblock halign-left valign-top">ICL</th>
+<th class="tableblock halign-left valign-top">ACL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Key type configuration</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">One 'key-type' and one 'address-type' per lookup, used for all frame types.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">One key type per frame type per lookup: 'etype-key-type', 'ipv4-key-type' and 'ipv6-key-type'.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Key types</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">'icl-key-normal', 'icl-key-double-tag', 'icl-key-ip-addr' and 'icl-key-mac-ip-addr' (default).</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">'acl-key-default', 'acl-key-etype' and 'acl-key-ext' (default).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">MAC addresses</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The source or the destination addresses, selected by the 'address-type', unless the large
+  'icl-key-mac-ip-addr' key is used.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Both the source and the destination addresses.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">VLAN tags</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Up to two tags of the frame as received, in the 'tag-list', each with its own TPID type, VID,
+  PCP and DEI.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The classified VID, PCP and DEI of the frame, and whether the frame is tagged.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">IP header</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Protocol, DSCP range and UDP/TCP port ranges.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Protocol, DS field, TTL, TCP flags, UDP/TCP port ranges and the first four bytes of a non UDP/TCP
+  payload.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Link from an earlier lookup</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The generic key, 'gkey'.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The ACL policy set by the ICL, 'icl-acl-link'.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>The ICL matches the tags of the frame as received, so it is the feature to use for classifying a
+frame by its tags. The ACL matches the classified values, so it is the feature to use for acting
+on the result of the classification.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 2. Actions</caption>
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top"></th>
+<th class="tableblock halign-left valign-top">ICL</th>
+<th class="tableblock halign-left valign-top">ACL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Forwarding</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">'filter' or 'redirect' to an 'egress-port-list'.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">'filter' or 'redirect' to an 'egress-port-list'.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Classification</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">VID, PCP, DEI, priority, DP, DSCP and the tag pop count.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Policing</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">An ACL policer, selected by 'policer-index'.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mirroring</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A copy to the Mirroring 'Monitor' port.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Link to a following lookup</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The generic key, and the ACL policy.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Counter</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The 'rx-count' of the rule and of the port default actions.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Port default actions</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">None.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The 'acl-port' actions of the ingress port, used as the action of lookup 0 when no ACE in
+  lookup 0 matches.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>An ICL rule has no counter. The frames selected by an ICL rule can be counted by an ACE which
+matches the ACL policy of the rule and does nothing else. See <a href="#tcam-uc-icl-count">Count the frames classified by an ICL rule</a>.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_why_use_more_than_one_lookup"><a class="anchor" href="#_why_use_more_than_one_lookup"></a>2.6. Why use more than one lookup</h3>
+<div class="paragraph">
+<p>A frame is matched against every lookup, but within a lookup only the first matching rule is
+applied. Multiple actions that must all apply to the same frame with different matching criterias
+can benefit from being placed in separate lookups. Each lookup also has its own key type, so each
+rule can use the key that holds the parameters it matches on. Can be used to optimize TCAM usage
+as differet key types have different size.</p>
+</div>
+<div class="paragraph">
+<p>In the ICL, a typical division is:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Lookup 0 controls the forwarding, filtering or discarding the frame. The filtering of later
+lookups is combined with a filter in lookup 0, while a redirect in lookup 0 is final and is
+not changed by later lookups.</p>
+</li>
+<li>
+<p>Lookup 1 classifies the VLAN and controls the tags, the classified VID and the tag pop count.</p>
+</li>
+<li>
+<p>Lookup 2 classifies the QoS, the priority, DP and DSCP.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>A later ICL lookup matches the VLAN tag of the frame as received, not the VID classified by an
+earlier lookup. To make a rule depend on an earlier lookup, link the two with the generic key.</p>
+</div>
+<div class="paragraph">
+<p>In the ACL, the lookups can match on different layers of the frame, each with a suitable key
+type: the MAC addresses, the classified VLAN, the IP header, or the UDP/TCP ports. They can also
+divide the actions:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Lookup 0 holds the rules which can replace the port default action. A frame with no hit in
+lookup 0 gets the port default action, and the actions of the rules hit in lookups 1 and 2 are
+combined with it.</p>
+</li>
+<li>
+<p>Policing is placed in one lookup, as a frame is policed by one ACL policer at most.</p>
+</li>
+<li>
+<p>Mirroring is placed in a lookup of its own, so that a frame is mirrored no matter which rules
+it hits in the other lookups.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_use_cases"><a class="anchor" href="#_use_cases"></a>3. Use cases</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The use cases below show the rules only. For how to read back a rule and its status, see the
+guide of the feature.<br>
+The ports used are '1' to '4'. The key types of all lookups are the default ones.</p>
+</div>
+<div class="sect2">
+<h3 id="_classify_the_vlan_from_other_than_the_frame_tag"><a class="anchor" href="#_classify_the_vlan_from_other_than_the_frame_tag"></a>3.1. Classify the VLAN from other than the frame tag</h3>
+<div class="paragraph">
+<p>By default, an untagged frame is classified to the port VID of the ingress port. An ICL rule can
+classify it to a VLAN selected by another property of the frame.<br>
+The rules below classify untagged frames received on port '1' by three properties:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>frames from the SMAC 00-00-00-00-00-01 are classified to VID 10 (MAC based VLAN),</p>
+</li>
+<li>
+<p>IPv4 frames from the 192.168.1.0/24 subnet are classified to VID 20 (subnet based VLAN),</p>
+</li>
+<li>
+<p>ARP frames are classified to VID 30 (protocol based VLAN).</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The rules are in the same lookup, so a frame is classified by the first of them that it matches.
+The 'tagged' parameter of the 'tag-list' restricts the rules to untagged frames.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-vlan-class" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 1
+    priority: 1
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-00-00-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+      tag-list:
+      - id: 1
+        tagged: zero
+    frame-any:
+      any:
+      -
+    actions:
+      enable: vid
+      vid-value: 10
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 2
+    priority: 2
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: zero
+    frame-ipv4:
+      sip: 192.168.1.0/24
+    actions:
+      enable: vid
+      vid-value: 20
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 3
+    priority: 3
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: zero
+    frame-etype:
+      etype: 2054
+      etype-mask: 65535
+    actions:
+      enable: vid
+      vid-value: 30</code></pre>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+A frame is now forwarded to member ports based on the classified VIDs 10, 20 and 30.
+Ingress Port '1' must also be a member if Ingress Filtering is enabled on it.
+See <a href="doc-cg-l2-vlan.html" class="xref page">the VLAN guide</a>.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="tcam-uc-broad-narrow"><a class="anchor" href="#tcam-uc-broad-narrow"></a>3.2. Broad forwarding rule and narrow priority rules in separate lookups</h3>
+<div class="paragraph">
+<p>The devices of a vendor with the OUI 00-11-22 are connected to port '1'. Their traffic may only be
+forwarded to port '2', and the traffic of two of the devices is given a higher priority:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>ICL lookup 0 matches the OUI, a broad range of source MACs, and restricts the forwarding to
+port '2'. A last rule in lookup 0 matches any frame and discards it, so only the devices of
+this vendor are allowed on port '1'.</p>
+</li>
+<li>
+<p>ICL lookup 1 matches the MAC of each of the two devices, a narrow range, and classifies the
+priority.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>A frame from one of the two devices hits a rule in both lookups, so it gets both the forwarding
+restriction and the priority. The priority rules do not repeat the forwarding action, and the
+forwarding rule does not need a copy per device. Placed in the same lookup, the device rules would
+be hit instead of the OUI rule and would each have to repeat its forwarding action.</p>
+</div>
+<div class="paragraph">
+<p>First, the forwarding is restricted in lookup 0. The mask FF-FF-FF-00-00-00 matches the OUI only:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-broad" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 5
+    priority: 5
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-11-22-00-00-00
+      smac-mask: FF-FF-FF-00-00-00
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then a last rule in lookup 0 discards all other frames received on port '1'. It matches any
+frame, and its higher 'priority' value places it after the OUI rule, so it is only hit by the
+frames which do not match the OUI. A 'filter' action with an empty 'egress-port-list' discards
+the frame:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-broad-discard" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 99
+    priority: 99
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the priority is classified in lookup 1, one rule per device:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-narrow" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 6
+    priority: 6
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-11-22-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      enable: priority
+      priority-value: 6
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 7
+    priority: 7
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-11-22-00-00-02
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      enable: priority
+      priority-value: 5</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="tcam-uc-vlan-translation"><a class="anchor" href="#tcam-uc-vlan-translation"></a>3.3. VLAN translation with separate security and classification lookups</h3>
+<div class="paragraph">
+<p>VLAN 100 has the member ports '1' to '4'. Port '1' connects to a network using VID 10, and port
+'2' to a network using VID 200. Inside the switch the traffic uses VID 100.<br>
+The translation is done in these steps:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>ICL lookup 0 does the access control. Frames with VID 10 received on port '1' may only be
+forwarded to port '2'. A last rule in lookup 0 discards all other frames received on port '1',
+so only frames with VID 10 are allowed on the port.</p>
+</li>
+<li>
+<p>ICL lookup 1 does the VLAN classification. Frames with VID 10 received on port '1' are
+classified to VID 100. The tag is popped on ingress, as it is by default on a VLAN aware port.</p>
+</li>
+<li>
+<p>ICL lookup 2 classifies the priority of the frames from their PCP, so frames with PCP 5 to 7 are
+given priority 6.</p>
+</li>
+<li>
+<p>On egress, the ECL pushes a C-tag with VID 200 on all the frames classified to VID 100 and
+transmitted on port '2'. The other member ports of VLAN 100 have no ECL rule, so they tag the
+frames according to their VLAN configuration, with VID 100.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Each ICL lookup matches the tag of the frame as received, not the VID classified by lookup 1, so
+each lookup can be changed without changing the others.</p>
+</div>
+<div class="paragraph">
+<p>First, the access control in lookup 0. The frames with VID 10 are forwarded to port '2' only:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-xlat-sec" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 10
+    priority: 10
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        vid: 10
+        vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The last rule in lookup 0 matches any frame received on port '1' and discards it. Its higher
+'priority' value places it after rule 10, so it is only hit by the frames without VID 10. A
+'filter' action with an empty 'egress-port-list' discards the frame:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-xlat-discard" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 19
+    priority: 19
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the VLAN classification in lookup 1:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-xlat-vid" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 11
+    priority: 11
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        vid: 10
+        vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      enable: vid
+      vid-value: 100</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the priority is classified in lookup 2. The PCP mask '6' matches the PCP values 4 to 7, so a
+second rule is needed to exclude PCP 4:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-xlat-qos" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 2
+    id: 12
+    priority: 12
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        vid: 10
+        vid-mask: 4095
+        pcp: 4
+        pcp-mask: 7
+    frame-any:
+      any:
+      -
+    actions: {}
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 2
+    id: 13
+    priority: 13
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      tag-list:
+      - id: 1
+        tagged: one
+        vid: 10
+        vid-mask: 4095
+        pcp: 4
+        pcp-mask: 4
+    frame-any:
+      any:
+      -
+    actions:
+      enable: priority
+      priority-value: 6</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Rule 12 matches PCP 4 and changes nothing, so a frame with PCP 4 is not matched by rule 13.</p>
+</div>
+<div class="paragraph">
+<p>Finally, the ECL pushes the VID 200 on all the frames classified to VID 100 and transmitted on
+port '2'. Ports '3' and '4' have no ECL rule and push the VID 100 of their VLAN configuration:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-xlat-ecl" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-ecl:ecl/ecl-rules/rule-list"
+  : id: 1
+    priority: 1
+    egress-port-list:
+    - '2'
+    match-params:
+      vid: 100
+    actions:
+      tag-list:
+      - id: 1
+        tpid-select: ecl-tpid-c
+        vid: 200</code></pre>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Ports '2' to '4' must be tagged members of VLAN 100, and port '1' must also be a member if
+Ingress Filtering is enabled on it. The frames from port '1' only reach port '2', but frames
+classified to VID 100 on the other member ports, including port '2', are forwarded to all of
+them as usual. For the translation in the other direction, from
+VID 200 on port '2' to VID 10 on port '1', add the corresponding ICL rule on port '2' and ECL rule
+on port '1'.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_classify_qos_in_the_icl_and_police_in_the_acl"><a class="anchor" href="#_classify_qos_in_the_icl_and_police_in_the_acl"></a>3.4. Classify QoS in the ICL and police in the ACL</h3>
+<div class="paragraph">
+<p>The ICL classifies, and the ACL polices. The two are linked by the ACL policy, so the ACE polices
+exactly the frames the ICL rule classified.<br>
+The ICL rule classifies the IPv4 UDP frames received on port '1' with IP destination port 5004 to
+priority 5, and assigns the ACL policy 7 to them. The ACE polices the frames with ACL policy 7 to
+1000 frames/s.</p>
+</div>
+<div class="paragraph">
+<p>First, the frames are classified in the ICL:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-qos-icl" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 20
+    priority: 20
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params: {}
+    frame-ipv4:
+      proto: 17
+      proto-mask: 255
+      dport-min: 5004
+      dport-max: 5004
+    actions:
+      enable: priority
+      priority-value: 5
+      acl-policy: 7</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the policer is created, and the ACE matching the ACL policy 7 points to it:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-qos-acl" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-policers/policer-list"
+  : index: 1
+    frame-rate: 1000
+
+- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 20
+    priority: 20
+    ingress-port-list:
+    - '1'
+    common-match-params:
+      icl-acl-link: 7
+      icl-acl-link-mask: 255
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: none
+      enable: policer
+      policer-index: 1</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The ACE does not repeat the UDP match of the ICL rule, so the ICL rule alone decides which frames
+are policed. The ACE is also free to use a smaller key than the ICL rule.</p>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+An ACE whose 'policer-index' names a policer that has not been created discards every
+frame it matches. See <a href="doc-cg-l2-acl.html#acl-policer-reference" class="xref page">ACL policer reference</a>.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_stream_policing"><a class="anchor" href="#_stream_policing"></a>3.5. Stream policing</h3>
+<div class="paragraph">
+<p>A stream is identified by its destination MAC and its VID, and policed by an ACE.<br>
+The ACE polices the stream with DMAC 01-00-5E-00-00-01 on the classified VID 100, received on port
+'1', to 10 Mbit/s.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-stream-pol" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-policers/policer-list"
+  : index: 2
+    bit-rate: '10000000'
+
+- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 30
+    priority: 30
+    ingress-port-list:
+    - '1'
+    common-match-params:
+      dmac: 01-00-5E-00-00-01
+      dmac-mask: FF-FF-FF-FF-FF-FF
+      vid: 100
+      vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: none
+      enable: policer
+      policer-index: 2</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The 'rx-count' of the ACE counts the frames matching the stream.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Streams can also be policed by Per Stream Filtering and Policing (PSFP), which adds stream
+gates and a maximum frame size. See <a href="doc-cg-tsn-psfp.html" class="xref page">the PSFP guide</a>.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_mac_based_mirroring_added_in_a_following_lookup"><a class="anchor" href="#_mac_based_mirroring_added_in_a_following_lookup"></a>3.6. MAC based mirroring added in a following lookup</h3>
+<div class="paragraph">
+<p>Mirroring is an action which is added to the frame, independently of what the other lookups do
+with it. Placed in a lookup of its own, a narrow mirroring ACE can pick a few frames out of the
+traffic handled by a broader ACE in an earlier lookup, without the broader ACE having to know
+about it.<br>
+Port '4' is the 'Monitor' port. The ACEs are:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>ACL lookup 0 matches the frames received on ports '1' to '3' from any station with the OUI
+00-11-22, a broad range of source MACs, and restricts their forwarding to ports '1' to '3'.</p>
+</li>
+<li>
+<p>ACL lookup 1 matches the frames from the single station 00-11-22-00-00-02, a narrow range, and
+mirrors them.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>A frame from the station hits an ACE in both lookups, so it is both forwarded according to the ACE
+in lookup 0 and mirrored by the ACE in lookup 1. The mirroring ACE does not repeat the forwarding
+action, and the forwarding ACE does not need a copy per mirrored station. Placed in the same
+lookup, only the first matching ACE would be hit, so the station would either not be mirrored or
+not be restricted.</p>
+</div>
+<div class="paragraph">
+<p>First, port '4' is given the Mirroring 'Monitor' role. See <a href="doc-cg-l2-mirror.html" class="xref page">the Mirroring
+guide</a>.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-mirror-mon" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='4']/\
+     mchp-velocitysp-port:eth-mirror/config/monitor"
+  : forwarding: false</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the broad ACE in lookup 0. The mask FF-FF-FF-00-00-00 matches the OUI only:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-mirror-broad" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 40
+    priority: 40
+    ingress-port-list:
+    - '1'
+    - '2'
+    - '3'
+    common-match-params:
+      smac: 00-11-22-00-00-00
+      smac-mask: FF-FF-FF-00-00-00
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '1'
+      - '2'
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the narrow ACE in lookup 1, which mirrors the frames of the single station:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-mirror-ace" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 1
+    id: 41
+    priority: 41
+    ingress-port-list:
+    - '1'
+    - '2'
+    - '3'
+    common-match-params:
+      smac: 00-11-22-00-00-02
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: none
+      enable: mirror</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The mirror copy is sent to the 'Monitor' port given by the Mirroring configuration, so port '4'
+receives it although it is not in the 'egress-port-list' of the ACE in lookup 0.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+ACL lookups 1 and 2 require a target with an extended VCAP.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_match_on_l2_l3_and_l4_in_three_acl_lookups"><a class="anchor" href="#_match_on_l2_l3_and_l4_in_three_acl_lookups"></a>3.7. Match on L2, L3 and L4 in three ACL lookups</h3>
+<div class="paragraph">
+<p>Each ACL lookup matches on its own layer of the frame and applies its own action, so a frame
+matching all three layers gets all three actions:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>ACL lookup 0 matches on L2, the DMAC of a server and the classified VID 100, and restricts the
+forwarding of the frames to the server port '2'.</p>
+</li>
+<li>
+<p>ACL lookup 1 matches on L3, IPv4 frames from the subnet 10.1.0.0/16, and polices them to
+10 Mbit/s.</p>
+</li>
+<li>
+<p>ACL lookup 2 matches on L4, UDP frames with the destination port 5004, and mirrors them to the
+'Monitor' port '4'.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The ACEs are independent of each other. A frame to the server from another subnet is forwarded
+but not policed, and only the UDP frames to port 5004 are mirrored. The key types of the three
+lookups are the default extended keys, which hold the MAC addresses, the IP header and the
+UDP/TCP ports.<br>
+The frames are received on port '1'. Port '4' has the Mirroring 'Monitor' role, see
+<a href="#_mac_based_mirroring_added_in_a_following_lookup">MAC based mirroring added in a following lookup</a>.</p>
+</div>
+<div class="paragraph">
+<p>First, the forwarding on L2 in lookup 0:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-layer-l2" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 0
+    id: 70
+    priority: 70
+    ingress-port-list:
+    - '1'
+    common-match-params:
+      dmac: 00-00-00-00-00-10
+      dmac-mask: FF-FF-FF-FF-FF-FF
+      vid: 100
+      vid-mask: 4095
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '2'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Then the policer, and the policing on L3 in lookup 1:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-layer-l3" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-policers/policer-list"
+  : index: 3
+    bit-rate: '10000000'
+
+- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 1
+    id: 71
+    priority: 71
+    ingress-port-list:
+    - '1'
+    common-match-params: {}
+    frame-ipv4:
+      sip: 10.1.0.0/16
+    actions:
+      forwarding: none
+      enable: policer
+      policer-index: 3</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Finally, the mirroring on L4 in lookup 2. The 'proto' selects UDP (17), and the destination port
+range is the single port 5004:</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-layer-l4" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 2
+    id: 72
+    priority: 72
+    ingress-port-list:
+    - '1'
+    common-match-params: {}
+    frame-ipv4:
+      proto: 17
+      proto-mask: 255
+      sport-min: 0
+      sport-max: 65535
+      dport-min: 5004
+      dport-max: 5004
+    actions:
+      forwarding: none
+      enable: mirror</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The source port range covers all ports, as a UDP/TCP port range which is not given only matches
+the port '0'.</p>
+</div>
+<div class="paragraph">
+<p>The three ACEs set different actions, so the order the lookups are processed in does not matter.
+Each ACE counts the frames it matches in its 'rx-count', so the counters show how much of the
+traffic hits each layer.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="tcam-uc-icl-count"><a class="anchor" href="#tcam-uc-icl-count"></a>3.8. Count the frames classified by an ICL rule</h3>
+<div class="paragraph">
+<p>An ICL rule has no counter, but an ACE matching its ACL policy counts the same frames. The ACE has
+no action, so the frames are not changed by it.<br>
+The ACE below counts the frames classified by the ICL rule of the QoS use case above, which
+assigns the ACL policy 7. It is placed in lookup 1, so it does not replace the policing ACE in
+lookup 0.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-icl-count" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list"
+  : lookup: 1
+    id: 50
+    priority: 50
+    ingress-port-list:
+    - '1'
+    common-match-params:
+      icl-acl-link: 7
+      icl-acl-link-mask: 255
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: none</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s read the counter:</p>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> request message:</p>
+</div>
+<div id="cg-fetch-req-tcam-icl-count" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/mchp-velocitysp-acl2:acl/acl-rules/rule-list[lookup='1'][id='50']/rx-count"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>FETCH</code> response message:</p>
+</div>
+<div id="cg-fetch-res-tcam-icl-count" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-acl2:acl/acl-rules/rule-list/rx-count"
+  : 0</code></pre>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+ACL lookups 1 and 2 require a target with an extended VCAP.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_chain_icl_lookups_with_the_generic_key"><a class="anchor" href="#_chain_icl_lookups_with_the_generic_key"></a>3.9. Chain ICL lookups with the generic key</h3>
+<div class="paragraph">
+<p>The generic key lets a rule in a later lookup act on a group of frames selected by several rules
+in an earlier lookup.<br>
+Lookup 0 marks the frames from two stations, SMAC 00-00-00-00-00-01 and 00-00-00-00-00-03, with the
+generic key 0x0010 (16). A single rule in lookup 1 then restricts the forwarding of all the marked
+frames to port '3', whatever else lookup 0 did to them.</p>
+</div>
+<div class="paragraph">
+<p><code>iPATCH</code> request message:</p>
+</div>
+<div id="cg-ipatch-req-tcam-gkey" class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 60
+    priority: 60
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-00-00-00-00-01
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      gkey-type: replace
+      gkey-value: 16
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 0
+    id: 61
+    priority: 61
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      smac: 00-00-00-00-00-03
+      smac-mask: FF-FF-FF-FF-FF-FF
+    frame-any:
+      any:
+      -
+    actions:
+      gkey-type: replace
+      gkey-value: 16
+
+- ? "/mchp-velocitysp-icl:icl/icl-rules/rule-list"
+  : lookup: 1
+    id: 62
+    priority: 62
+    ingress-port-list:
+    - '1'
+    lookup-params: {}
+    common-match-params:
+      gkey: 16
+      gkey-mask: 65535
+    frame-any:
+      any:
+      -
+    actions:
+      forwarding: filter
+      egress-port-list:
+      - '3'</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>With 'gkey-type' 'add', each lookup can contribute its own bits to the generic key, and a later
+lookup can match on any combination of them with the 'gkey-mask'.</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  This page was built using <a href="https://antora.org">Antora</a>
+</footer>
+<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script async src="../_/js/vendor/highlight.js"></script>
+<script src="../_/js/vendor/lunr.js"></script>
+<script src="../_/js/search-ui.js" id="search-ui-script" data-site-root-path=".." data-snippet-length="100" data-stylesheet="../_/css/search.css"></script>
+<script async src="../search-index.js"></script>
+  </body>
+</html>
